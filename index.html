@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>William Amorim, portfólio</title>
+<meta name="claude:search" content="Portfólio de William Amorim, de Engenharia de Computação, com o GMS (sistema de manufatura em Power Platform), o andon digital do TCC 2, fluxos de Power Automate e painéis de Power BI recriados, e projetos de código aberto. A pessoa testa um apontamento num tablet, vê o painel da célula reagir, para uma etapa e muda a cor da torre. Visual de papel de ficha verde, mangueira hidráulica e telas escuras. Também serve como site pessoal, currículo online e página de apresentação.">
+<meta name="description" content="William Amorim, Engenharia de Computação. Tiro processo de fábrica do papel e transformo em sistema que a operação usa todo dia.">
+<meta property="og:title" content="William Amorim, portfólio"><meta property="og:description" content="Tiro processo de fábrica do papel e transformo em sistema que a operação usa todo dia.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23C9D3B0'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%23161B12' stroke-width='5'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%238D9B74' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* Papel da ficha verde e verde de máquina são os dois campos da página. Preto só nas telas. Caneta azul marca o que se clica. */
+:root{color-scheme:light;--papel:#C9D3B0;--campo:#DDE4CA;--linha:#8D9B74;--tinta:#161B12;--tinta2:#3E4934;--caneta:#1F3FBF;
+--maq:#21342A;--maq2:#2B4236;--maql:#50695A;--claro:#EFF4E4;--claro2:#BCCAB1;
+--tela:#07090D;--tela2:#121820;--fio:#2C3642;--txt:#F4F6F8;--txt2:#9DA9B6;--ciano:#22C5DE;--ambar:#F7AE2F;--verm:#D42A22;--violeta:#7C4DF0;
+--g:max(5vw,16px);--tit:"Barlow Condensed","Arial Narrow",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.55 Barlow,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--tit);font-weight:600;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.1rem,1.55rem + 2.2vw,3.25rem)}h3{font-size:1.6rem}
+p{margin:0 0 1em;max-width:62ch;text-wrap:pretty}ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}img{display:block;max-width:100%;height:auto}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--caneta);outline-offset:3px}.maq :focus-visible,.tela :focus-visible{outline-color:#fff}
+.w{width:min(100% - 2*var(--g),1180px);margin-inline:auto}.maq{background:var(--maq);color:var(--claro)}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:2px solid var(--tinta);border-radius:3px;font-weight:600;text-decoration:none;background:none}
+.bt.cheio{background:var(--tinta);color:var(--papel)}.bt:hover{background:var(--caneta);border-color:var(--caneta);color:#fff}
+.nota{font-size:15px;line-height:1.5;margin:0}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.capa{position:relative;z-index:2;background:var(--papel);box-shadow:0 12px 30px rgba(18,14,8,.42);padding-bottom:clamp(28px,3.4vw,48px)}
+.capa nav{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 28px;padding-block:10px;border-bottom:1.5px solid var(--tinta)}
+.capa nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.capa nav a:hover{color:var(--caneta);text-decoration:underline}
+.capa nav .eu{font:600 1.55rem/1 var(--tit)}.capa nav div{display:flex;flex-wrap:wrap;gap:2px clamp(14px,2.2vw,26px)}.capa nav div a{flex:none;white-space:nowrap}
+.frase{padding-top:clamp(26px,4vw,56px);display:grid;gap:22px clamp(28px,5vw,72px)}
+h1{font-size:clamp(2.45rem,1.6rem + 3.3vw,3.95rem);line-height:1.02}
+.busca{font-weight:600}.capa .bts .bt{padding-inline:16px}
+.numeros{display:grid;gap:14px clamp(24px,4vw,56px);margin-top:clamp(26px,3.4vw,44px);padding-top:18px;border-top:1.5px solid var(--tinta)}
+.numeros div{display:flex;flex-direction:column}.numeros dt{order:2;font-size:16px;line-height:1.4;max-width:34ch}.numeros dd{font:600 clamp(1.9rem,1.5rem + 1.3vw,2.6rem)/1.05 var(--tit);margin-bottom:4px}
+.capa .fonte{margin-top:14px;color:var(--tinta2);max-width:none}
+@media(min-width:700px){.numeros{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bts{display:flex;flex-wrap:wrap;gap:8px}@media(max-width:480px){.bts .bt{padding:0 15px}}
+@media(min-width:900px){.frase{grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);align-items:end}.frase p{margin-bottom:22px}}
+</style>
+<header class="capa" id="topo">
+  <nav class="w" aria-label="Seções">
+    <a class="eu" href="#topo">William Amorim</a>
+    <div><a href="#gms">GMS</a><a href="#andon">Andon</a><a href="#automate">Automate</a><a href="#bi">Power BI</a><a href="#codigo">Código</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a></div>
+  </nav>
+  <div class="w frase">
+    <h1>Tiro processo de fábrica do papel e transformo em sistema que a&nbsp;operação usa todo dia.</h1>
+    <div>
+      <p>Sou de Lorena/SP e me formei em Engenharia de Computação na UNISAL em dezembro de 2026, depois de um ano e meio na Danfoss Power Solutions automatizando uma célula de mangueiras hidráulicas com Power Platform.</p>
+      <p class="busca">Busco vaga em soluções digitais, dados ou automação, na região de Lorena/SP ou remoto.</p>
+      <div class="bts"><a class="bt cheio" href="#contato">Falar comigo</a><a class="bt" href="curriculo-william-amorim.pdf" aria-label="Currículo em PDF">Currículo</a><a class="bt" href="https://www.linkedin.com/in/william-amorim089">LinkedIn</a><a class="bt" href="https://github.com/WilliamNRAmorim">GitHub</a></div>
+    </div>
+  </div>
+  <div class="w">
+    <dl class="numeros" aria-label="Resultados do GMS">
+      <div><dt>para achar o lote de uma reclamação. Nas fichas de papel, levava de um a dois.</dt><dd>De dias para minutos</dd></div>
+      <div><dt>com a fila visível no sistema. No papel, nenhuma etapa aparecia para a gestão.</dt><dd>8 de 8 etapas</dd></div>
+      <div><dt>das ordens registradas no GMS também estavam no SAP, em agosto de 2026.</dt><dd>96,4%</dd></div>
+    </dl>
+    <p class="nota fonte">Resultados do GMS, descritos no meu TCC. O tempo de busca é estimativa da equipe do Kaizen, sem cronometragem.</p>
+  </div>
+</header>
+
+<style>
+.palco{position:relative;padding-top:min(56vw,270px)}
+.foto{position:absolute;inset:0 0 auto;height:min(90vw,470px);overflow:hidden;background:#8c8780}
+.foto img{position:absolute;max-width:none;width:150vw;left:-30vw;top:-3vw}
+.tablet{position:relative;container-type:inline-size;margin-inline:auto;width:min(100%,640px);background:#191B1D;border-radius:22px;padding:12px;box-shadow:-16px 26px 48px rgba(16,12,6,.5),-3px 7px 14px rgba(16,12,6,.38),inset 0 0 0 1px #43484C}
+.tela{background:var(--tela);color:var(--txt);border-radius:9px;overflow:hidden;font-size:16px;line-height:1.35}
+.tela button{border-radius:3px}
+.tablet .topo{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;padding:12px 16px;background:var(--tela2)}
+.tablet .topo b{flex:none;font:600 1.5rem/1.1 var(--tit)}.tablet .topo span{color:var(--ciano)}.tablet .topo span{white-space:nowrap}.tablet .topo i{margin-left:auto;font-style:normal;white-space:nowrap;color:var(--txt2)}
+.apont{display:grid;gap:14px;padding:14px 16px 16px}
+.apont h3,.apont label{display:block;font:600 1.15rem/1.2 var(--tit);margin-bottom:8px}
+#ops{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#ops button{display:flex;flex-direction:column;align-items:flex-start;min-height:52px;padding:7px 12px;border:1.5px solid var(--fio);background:var(--tela2);text-align:left}
+#ops b{font-weight:600}#ops span{font-size:14px;color:var(--txt2)}#ops button[aria-pressed=true]{border-color:var(--violeta);background:#271B4D}#ops button[aria-pressed=true] span{color:#CDBEFF}
+.visor{display:flex;align-items:center;border:2px solid var(--fio);background:var(--tela2);border-radius:3px;padding:0 14px}
+.visor input{flex:1;width:100%;border:0;background:none;outline:0;font:600 2.3rem/1 var(--tit);padding:10px 0;font-variant-numeric:tabular-nums}.visor:focus-within{border-color:#fff}
+.visor.atencao{border-color:var(--ambar)}.visor.erro{border-color:var(--verm)}.visor span{color:var(--txt2);font-size:1.2rem}
+#aviso{min-height:46px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin:8px 0 10px;max-width:none;font-size:15px;color:var(--txt2)}
+#aviso.atencao{color:var(--ambar)}#aviso.erro{color:#FF8A83}#aviso.ok{color:var(--ciano)}
+.pad{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.pad button{min-height:48px;border:1.5px solid var(--fio);background:var(--tela2);font:600 1.45rem/1 var(--tit)}.pad button:hover{background:#1D2632}.pad button:active{background:#2A3644}
+.pad .limpar{font-size:1.15rem;color:var(--txt2)}
+.pad .apontar{grid-column:2/-1;min-height:62px;background:var(--violeta);border-color:var(--violeta);color:#fff;font-size:1.6rem}.pad .apontar:hover{background:#8F64FA}.pad .apontar small{display:block;font:500 14px/1.3 Barlow,sans-serif;margin-top:3px;color:#fff}
+@container(min-width:600px){.apont{grid-template-columns:210px minmax(0,1fr);gap:20px;padding:16px 20px 20px}#ops{grid-template-columns:minmax(0,1fr)}
+.pad{grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.9fr)}.pad .limpar{grid-column:4;grid-row:1}.pad .apontar{grid-column:4;grid-row:2/5}}
+.legenda{display:grid;gap:14px;padding-block:22px}.legenda b{font-weight:600}.legenda p{color:var(--claro2)}.legenda b{color:var(--claro)}
+@media(min-width:700px){.legenda{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr);gap:48px}}
+@media(min-width:1100px){.legenda{grid-template-columns:372px minmax(0,1fr)}.palco{padding-block:clamp(40px,4.4vw,72px)}.foto{inset:0;height:auto}.foto img{width:127vw;left:-23.5vw;top:-.6vw}.tablet{margin-right:0;width:760px;padding:14px}}
+</style>
+<main>
+<div class="maq">
+  <div class="palco" id="demo">
+    <div class="foto"><img src="img/bancada.webp" width="1920" height="1280" alt="Ficha verde de papel, em branco, numa prancheta gasta, com marca de graxa e caneta azul, sobre uma bancada de oficina."></div>
+    <div class="w"><div class="tablet" role="group" aria-label="Demonstração do apontamento do GMS, com dados fictícios"><div class="tela">
+      <div class="topo"><b>Apontamento</b><span>Trançagem</span><i>Turno A</i></div>
+      <div class="apont">
+        <div><h3 id="r-ops">Selecione a OP</h3><div id="ops" role="group" aria-labelledby="r-ops"></div></div>
+        <div>
+          <label for="metros">Metragem</label>
+          <div class="visor" id="visor"><input id="metros" inputmode="none" autocomplete="off" value="57,0"><span>m</span></div>
+          <p id="aviso" role="status"></p>
+          <div class="pad" id="pad"></div>
+        </div>
+      </div>
+    </div></div></div>
+  </div>
+  <div class="w legenda">
+    <p class="nota"><b>Antes.</b> A ficha verde rodava as oito etapas e voltava com graxa. O número chegava à supervisão com um a dois dias de atraso.</p>
+    <p class="nota"><b>Agora.</b> O operador aponta na estação. Esta tela funciona, pode testar: medida fora da faixa só avisa, porque travar a tela faz o operador abandonar o sistema. Metragem vazia ou zero não passa. Dados fictícios.</p>
+  </div>
+</div>
+
+<style>
+#gms{padding-block:clamp(36px,5vw,72px) clamp(52px,6.5vw,96px)}
+.caso{display:grid;gap:36px clamp(36px,6vw,88px);margin-top:26px}
+.tese{font:600 clamp(1.7rem,1.35rem + 1.3vw,2.35rem)/1.12 var(--tit);margin:28px 0 6px;max-width:20ch}
+.trilha li{display:grid;grid-template-columns:22px 22px minmax(0,1fr);gap:0 6px;padding-bottom:20px;position:relative}
+.trilha li::before,.trilha li::after{content:"";width:12px;position:absolute;top:0;bottom:0}
+.trilha li::before{left:5px}.trilha li::after{left:33px}
+.trilha .p::before{background:var(--papel)}.trilha .s::after{background:var(--violeta)}
+.trilha .p1::before,.trilha .s1::after{top:6px;border-radius:6px 6px 0 0}.trilha .pf::before{bottom:auto;height:22px;border-radius:0 0 6px 6px}
+.trilha .sf{padding-bottom:0}.trilha .sf::after{bottom:0;-webkit-mask:linear-gradient(#000 40%,transparent);mask:linear-gradient(#000 40%,transparent)}
+.trilha div{grid-column:3;padding-left:12px}.trilha b{display:block;font:600 1.35rem/1.15 var(--tit)}.trilha span{color:var(--claro2)}
+.chave{display:flex;flex-wrap:wrap;gap:6px 20px;margin-bottom:18px;font-size:15px}.chave span{display:flex;align-items:center;gap:8px}.chave i{width:12px;height:12px;border-radius:3px}
+.mais{margin-top:clamp(36px,5vw,64px);border-top:1.5px solid var(--maql)}
+.mais div{display:grid;gap:2px 28px;padding-block:14px;border-bottom:1px solid var(--maql)}
+.mais dt{font:600 1.35rem/1.2 var(--tit)}.mais dd{color:var(--claro2)}
+@media(min-width:760px){.mais div{grid-template-columns:minmax(0,.42fr) minmax(0,1fr);align-items:baseline}}
+@media(min-width:900px){.caso{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+</style>
+<section class="maq" id="gms"><div class="w">
+  <h2>GMS, o sistema que aposentou a ficha verde</h2>
+  <div class="caso">
+    <div>
+      <p>O Guaratinguetá Manufacturing System é um MES em low-code que desenvolvi na Danfoss, junto com quem opera a célula e me ensinou a fábrica. Ele usa Power Apps, Power Automate, Power BI, SharePoint e SQL Server. Com ele, a célula de mangueiras passou a apontar inspeção, montagem e hora a hora direto no sistema.</p>
+      <p>Antes de desenhar a primeira tela, passei duas semanas na célula, nos três turnos. Depois o ciclo virou diário: de manhã na estação, à tarde desenvolvendo, versão nova no turno seguinte.</p>
+      <p>O low-code foi restrição, porque era a plataforma que a TI já tinha homologado. Mesmo assim tratei o GMS como software: norma escrita, diário de decisões e código das telas versionado.</p>
+      <p class="tese">Não criamos o dado. Zeramos o custo de acessá-lo.</p>
+      <p class="nota" style="color:var(--claro2)">Tese do meu TCC</p>
+    </div>
+    <div>
+      <div class="chave" aria-hidden="true"><span><i style="background:var(--papel)"></i>Ficha de papel</span><span><i style="background:var(--violeta)"></i>GMS em uso</span></div>
+      <ol class="trilha">
+        <li class="p p1"><div><b>Agosto de 2025</b><span>Duas semanas de observação na célula.</span></div></li>
+        <li class="p s s1"><div><b>Outubro de 2025</b><span>Primeiras telas em uso, ao lado do papel.</span></div></li>
+        <li class="p s"><div><b>Fevereiro de 2026</b><span>Papel e sistema em paralelo, com comparação diária.</span></div></li>
+        <li class="p pf s"><div><b>Maio de 2026</b><span>A ficha verde sai de circulação. Foram nove meses, dois desenvolvendo e sete implantando.</span></div></li>
+        <li class="s"><div><b>Terceiro trimestre de 2026</b><span>Indicação ao Danfoss Kaizen Award. O projeto também virou meu TCC 1.</span></div></li>
+        <li class="s sf"><div><b>Dezembro de 2026</b><span>TCC 2 concluído, com nota 10.</span></div></li>
+      </ol>
+    </div>
+  </div>
+  <dl class="mais">
+    <div><dt>Conferência com o SAP</dt><dd>Um fluxo compara os apontamentos do GMS com o SAP todo dia.</dd></div>
+    <div><dt>Plano sincronizado</dt><dd>As ordens de produção e os tempos de máquina entram por fluxos do Power Automate.</dd></div>
+    <div><dt>Assistente no Copilot Studio</dt><dd>Responde perguntas sobre a produção com os dados do GMS. Ficou em piloto no Teams.</dd></div>
+    <div><dt>Painéis para a liderança</dt><dd>OEE, produtividade, refugo e lead time em Power BI.</dd></div>
+    <div><dt>Gente treinada</dt><dd>Documentação, instruções de trabalho e treinamento dos operadores.</dd></div>
+  </dl>
+</div></section>
+
+<style>
+.dentro{display:flex;flex-direction:column;padding-top:clamp(48px,6vw,88px);overflow:hidden}
+.dentro .w{position:relative;z-index:1}.dentro h2{margin-bottom:14px}.dentro .w p{margin:0}
+.trama{width:100%;max-width:none;height:clamp(250px,42vw,680px);object-fit:cover;object-position:46% 50%;margin-block:-.5vw -5vw;-webkit-mask:linear-gradient(transparent,#000 24%,#000 72%,transparent);mask:linear-gradient(transparent,#000 24%,#000 72%,transparent)}
+.camadas{position:relative;display:grid;gap:14px;padding-inline:var(--g);max-width:640px}
+.camadas li{display:grid;grid-template-columns:clamp(112px,32vw,170px) minmax(0,1fr);align-items:center;gap:18px}
+.peca{position:relative;aspect-ratio:564/var(--n);overflow:hidden}
+.peca img{position:absolute;left:100%;top:0;max-width:none;width:calc(var(--n)/564*100%);transform-origin:0 0;transform:rotate(90deg)}
+.camadas .cob .peca{aspect-ratio:564/1330}
+.camadas b{display:block;font:600 1.5rem/1.1 var(--tit)}.camadas em{font-style:normal;color:var(--tinta2);font-size:15px}.camadas span{display:block;font-size:16px;line-height:1.45;margin-top:4px}
+.dentro .w .credito{margin:0 0 22px;color:var(--tinta2)}.camadas{order:1}
+@media(min-width:900px){.dentro{padding-bottom:clamp(48px,6vw,88px)}.camadas{order:0}.dentro .w .credito{margin:28px 0 0}
+.camadas{display:flex;max-width:none;gap:1.7vw;padding:0 0 0 calc(max(var(--g),50vw - 590px) - .6vw)}.camadas li{flex:none;display:block}
+.peca,.camadas .cob .peca{aspect-ratio:auto;height:15vw;overflow:visible}.peca img{position:static;height:100%;width:auto;transform:none}
+.camadas .cob{flex:1}.camadas .cob .peca{overflow:hidden}.camadas div+div{padding-left:.6vw;max-width:230px;margin-top:4px}}
+</style>
+<section class="dentro" id="camadas">
+  <div class="w"><h2>Por dentro, quatro camadas</h2>
+  <p>Uma mangueira hidráulica não cria pressão, ela leva a força até onde o trabalho acontece. O GMS faz isso com o dado: leva até quem decide.</p></div>
+  <img class="trama" src="img/trama.webp" width="2048" height="1152" loading="lazy" alt="Mangueira hidráulica preta com a trama de aço à mostra.">
+  <ul class="camadas">
+    <li><div class="peca" style="--n:922"><img src="img/terminal.webp" width="922" height="564" alt=""></div><div><b>Power Apps</b><em>O terminal</em><span>Coleta. O operador registra na estação.</span></div></li>
+    <li><div class="peca" style="--n:640"><img src="img/tubo.webp" width="640" height="564" alt=""></div><div><b>SharePoint e SQL Server</b><em>O tubo</em><span>Dados. Um registro digital por ordem.</span></div></li>
+    <li><div class="peca" style="--n:647"><img src="img/tranca.webp" width="647" height="564" alt=""></div><div><b>Power Automate</b><em>A trama de aço</em><span>Orquestração. Sincroniza o plano e confere com o SAP.</span></div></li>
+    <li class="cob"><div class="peca" style="--n:2200"><img src="img/cobertura.webp" width="2200" height="564" alt="Cobertura de borracha com a gravação William Amorim, Engenharia de Computação."></div><div><b>Power BI</b><em>A cobertura</em><span>Análise. Hora a hora, paradas e refugo à vista.</span></div></li>
+  </ul>
+  <div class="w"><p class="nota credito">Modelo 3D gerado por código em Python, feito para a defesa do TCC.</p></div>
+</section>
+
+<style>
+#andon{padding-top:clamp(48px,6vw,88px)}
+.dupla{display:grid;gap:22px clamp(28px,5vw,72px);margin-top:18px}.dupla figcaption{color:var(--claro2);margin-top:8px}
+@media(min-width:900px){.dupla{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+.cena{display:grid;margin-top:26px}
+.torre{--d:0px;container-type:size;position:relative;height:min(74vw,570px);overflow:hidden;background:#6d7274}
+.torre div{position:absolute;left:0;top:0;width:100%;aspect-ratio:1408/1760;transform:translateY(-8.5%)}
+.torre img{position:absolute;max-width:none}.torre .base{inset:0;width:100%;height:100%}
+.torre .luz{opacity:0;transition:opacity .22s}
+[data-luz=ambar] .l-apag,[data-luz=ambar] .l-amb,[data-luz=verde] .l-apag,[data-luz=verde] .l-ver{opacity:1}
+.tv{padding:clamp(14px,2vw,26px) max(16px,min(5vw,28px)) clamp(18px,2.4vw,30px);border-radius:0;font-size:16px}
+.tv .topo{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;margin-bottom:14px}.tv .topo b{font:600 clamp(1.7rem,1.4rem + 1vw,2.2rem)/1 var(--tit)}
+.tv time{margin-left:auto;font:600 1.4rem/1 var(--tit);font-variant-numeric:tabular-nums;color:var(--txt2)}
+.lamp{display:flex;gap:7px}.lamp i{width:16px;height:16px;border-radius:50%;background:#2A323C}
+[data-luz=verm] .lamp i:nth-child(1){background:#FF3B30}[data-luz=ambar] .lamp i:nth-child(2){background:var(--ambar)}[data-luz=verde] .lamp i:nth-child(3){background:#2FD36F}
+.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px}
+.ctl label{font-size:14px;color:var(--txt2)}.ctl select{display:block;width:100%;min-height:48px;margin-top:4px;padding:0 10px;background:var(--tela2);border:1.5px solid var(--fio);border-radius:3px;font-size:16px;color:var(--txt);color-scheme:dark}
+.ctl button{grid-column:1/-1;min-height:50px;border:0;background:var(--verm);color:#fff;font:600 1.35rem/1 var(--tit);padding:0 22px}.ctl button.volta{background:#17834A}.ctl button:hover{filter:brightness(1.12)}
+#etapas{display:grid;gap:6px}
+#etapas li{display:grid;grid-template-columns:minmax(0,1fr) auto 62px;align-items:center;gap:1px 12px;padding:8px 12px;background:var(--tela2);border-radius:3px}
+#etapas b{font:600 1.25rem/1.15 var(--tit);grid-area:1/1}#etapas .e{grid-area:2/1;font-size:14px;color:var(--txt2)}#etapas .prod .e{color:var(--ciano)}
+#etapas .f{grid-area:1/2;display:flex;gap:4px}#etapas .t{grid-area:1/3;text-align:right}#etapas .o{grid-area:2/2/auto/4;text-align:right;font-weight:600;font-size:15px}
+#etapas .t{font-variant-numeric:tabular-nums;font-size:15px;color:var(--txt2)}
+#etapas .f i{width:12px;height:12px;border-radius:50%;border:2px solid #C9B8FF;background:var(--violeta)}#etapas .f.cheia i{border-color:#FFD98F;background:var(--ambar)}
+#etapas .par{background:var(--verm)}#etapas .par .e,#etapas .par .t{color:#fff}
+.baixo{display:grid;gap:18px 28px;margin-top:18px}.baixo h3{font-size:1.3rem;margin-bottom:8px}
+#alertas li{padding:10px 12px;border-radius:3px;margin-bottom:6px;font-weight:500}#alertas .verm{background:#4A1512;color:#FFD9D6}#alertas .ambar{background:#40300C;color:#FFE3A8}#alertas .verde{background:#0E3520;color:#BFF5D3}
+#eventos li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:8px;padding:5px 0;border-bottom:1px solid var(--fio);font-size:15px;color:var(--txt2)}#eventos span{color:var(--txt);font-variant-numeric:tabular-nums}
+@media(min-width:620px){.ctl{grid-template-columns:repeat(2,minmax(0,1fr)) auto;align-items:end}.ctl button{grid-column:auto;min-width:170px;min-height:48px}
+#etapas{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}#etapas li{display:flex;flex-direction:column;align-items:flex-start;gap:3px;padding:12px;min-height:148px}
+#etapas .f{height:14px;margin-top:auto;order:1}#etapas .t{order:2}#etapas .o{text-align:left}.baixo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:820px){.cena{grid-template-columns:minmax(0,1fr) clamp(230px,31vw,520px);grid-template-areas:"tv torre"}.torre{grid-area:torre;height:auto}.tv{grid-area:tv;padding-left:max(var(--g),calc(50vw - 590px))}
+.torre div{--d:6cqw;width:max(100cqw + var(--d),80cqh);left:auto;right:calc(-1*var(--d));transform:none}}
+@media(min-width:820px) and (max-width:1300px){.torre div{--d:14cqw}#etapas li{padding:10px}}
+</style>
+<section class="maq" id="andon"><div class="w">
+  <h2>TCC 2: andon digital</h2>
+  <div class="dupla">
+    <div>
+      <p>No TCC 2 concluí e validei o GMS. A parte que mais aparece é o andon, o painel que mostra em tempo real quando a linha para e por quê. O Power Automate captura os eventos e o Power BI mostra.</p>
+      <p>Nota 10, com orientação do Prof. Dr. Bruno Bustamante Ferreira Leonor.</p>
+      <p class="nota" style="color:var(--claro2)">O painel abaixo é uma simulação com dados fictícios. Retome a Vulcanização e veja a torre mudar de cor. O que você aponta no tablet também aparece aqui.</p>
+    </div>
+    <figure><img src="img/defesa.webp" width="1300" height="795" loading="lazy" alt="William na defesa do TCC, diante do slide Muito obrigado, com o logo do GMS."><figcaption class="nota">Na defesa do TCC. Os nomes do agradecimento estão desfocados por privacidade.</figcaption></figure>
+  </div></div>
+  <div class="cena" id="painel" data-luz="verm">
+    <div class="torre"><div>
+      <img class="base" src="img/torre.webp" width="1100" height="1375" loading="lazy" alt="Torre de sinalização industrial que acende vermelho, amarelo ou verde conforme o painel.">
+      <img class="luz l-apag" src="img/luz-apagada.webp" alt="" style="left:67.188%;top:12.159%;width:19.744%;height:15.568%">
+      <img class="luz l-amb" src="img/luz-ambar.webp" alt="" style="left:67.188%;top:29.773%;width:19.744%;height:14.886%">
+      <img class="luz l-ver" src="img/luz-verde.webp" alt="" style="left:67.116%;top:46.932%;width:19.815%;height:15%">
+    </div></div>
+    <div class="tv tela">
+      <div class="topo"><b>Painel da célula</b><span class="lamp" aria-hidden="true"><i></i><i></i><i></i></span><time id="relogio">10:30:00</time></div>
+      <div class="ctl"><label for="s-etapa">Etapa<select id="s-etapa"></select></label><label for="s-motivo">Motivo<select id="s-motivo"></select></label><button type="button" id="b-parar">Retomar etapa</button></div>
+      <ol id="etapas"></ol>
+      <div class="baixo"><div><h3>Onde olhar agora</h3><ul id="alertas" aria-live="polite"></ul></div><div><h3>Eventos capturados</h3><ol id="eventos"></ol></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#automate{padding-block:clamp(48px,6vw,88px)}#automate h2{max-width:20ch}#automate .w>p{color:var(--claro2);max-width:60ch}
+.flow{margin-top:26px;background:#22372d;border:1px solid var(--maql);border-radius:10px;padding:clamp(16px,3vw,30px);max-width:720px}
+.step{display:flex;gap:12px;align-items:flex-start;background:#fff;color:#1F1F1E;border-radius:7px;padding:11px 14px;box-shadow:0 2px 0 rgba(0,0,0,.22)}
+.step .ic{flex:none;width:34px;height:34px;border-radius:6px;display:grid;place-items:center;color:#fff}.step .ic svg{width:20px;height:20px}
+.step b{display:block;font:600 1.08rem/1.2 var(--tit)}.step small{display:block;color:#5a5f57;font-size:13px;line-height:1.35;margin-top:1px}
+.conn{width:2px;height:22px;background:var(--maql);margin:0 0 0 30px}
+.fork{margin-left:30px;border-left:2px solid var(--maql);border-bottom:2px solid var(--maql);border-bottom-left-radius:10px;height:18px;width:calc(50% - 30px);margin-bottom:-2px}
+.branch{display:grid;gap:16px;margin-top:0}
+.branch section{min-width:0}
+.chip{display:inline-block;font:600 .95rem/1 var(--tit);padding:5px 11px;border-radius:999px;margin-bottom:10px}
+.chip.n{background:#4A1512;color:#FFC9C4}.chip.s{background:#0E3520;color:#BFF5D3}
+.branch .conn{margin-left:16px}
+@media(min-width:680px){.branch{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}}
+</style>
+<section class="maq" id="automate"><div class="w">
+  <h2>Power Automate: a conferência que roda de madrugada</h2>
+  <p>Um dos fluxos que mantenho. Antes de a supervisão chegar, o GMS já conferiu o dia contra o SAP e deixou a lista de divergências pronta. Aqui vai uma versão simplificada, só para mostrar a ideia.</p>
+  <div class="flow">
+      <div class="step"><span class="ic" style="background:#7A5AC9"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18"/><path d="M12 7.5V12l3 2"/></svg></span><div><b>Recorrência</b><small>Gatilho de tempo, antes do primeiro turno</small></div></div>
+      <div class="conn" aria-hidden="true"></div>
+      <div class="step"><span class="ic" style="background:#0E7C7B"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c4 0 7 1.3 7 3s-3 3-7 3-7-1.3-7-3 3-3 7-3"/><path d="M5 6v12c0 1.7 3 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3 3 7 3s7-1.3 7-3"/></svg></span><div><b>Buscar no GMS</b><small>Apontamentos do dia no SharePoint</small></div></div>
+      <div class="conn" aria-hidden="true"></div>
+      <div class="step"><span class="ic" style="background:#C4511E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 10h18M3 15h18M9 4v16M15 4v16"/></svg></span><div><b>Ler o SAP</b><small>Produção e refugo do dia</small></div></div>
+      <div class="conn" aria-hidden="true"></div>
+      <div class="step"><span class="ic" style="background:#3D53B5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3v4c0 2 1.6 4 4 4h8"/><path d="M6 21v-4c0-2 1.6-4 4-4h8"/><path d="M15 8l4 3-4 3"/></svg></span><div><b>Casar por OP e material</b><small>Compara o que cada sistema registrou</small></div></div>
+      <div class="conn" aria-hidden="true"></div>
+      <div class="step"><span class="ic" style="background:#5F6368"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v6"/><path d="M12 9c0 4-6 4-6 8v4"/><path d="M12 9c0 4 6 4 6 8v4"/></svg></span><div><b>Bate com o SAP?</b><small>Condição que separa o dia limpo do que precisa de gente</small></div></div>
+      <div class="fork" aria-hidden="true"></div>
+      <div class="branch">
+        <section><span class="chip n">Se não bate</span><div class="step"><span class="ic" style="background:#B5322A"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4"/><path d="M12 11.5v5M9.5 14h5"/></svg></span><div><b>Registrar a divergência</b><small>Grava no log com a tratativa</small></div></div><div class="conn" aria-hidden="true"></div><div class="step"><span class="ic" style="background:#3D53B5"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-4 3z"/></svg></span><div><b>Avisar a supervisão</b><small>Lista das OPs no Teams</small></div></div></section>
+        <section><span class="chip s">Se bate</span><div class="step"><span class="ic" style="background:#137C43"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4 10-11"/></svg></span><div><b>Fechar o dia</b><small>Sem pendência de conferência</small></div></div></section>
+      </div>
+  </div>
+</div></section>
+<style>
+#bi{padding-block:clamp(48px,6vw,88px)}
+#bi h2{max-width:22ch}#bi>.w>p{margin-top:12px}
+.report{margin-top:26px;background:#fff;color:#1F1F1E;border-radius:6px;overflow:hidden;border:1px solid #c6d2bb;box-shadow:0 18px 44px rgba(16,12,8,.26)}
+.rhead{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;padding:12px 18px;background:#E2000F;color:#fff}
+.rhead b{flex:none;font:600 1.55rem/1 var(--tit);letter-spacing:.03em}.rhead span{font-size:14px;opacity:.94}
+.tabs2{display:flex;gap:2px;padding:6px 10px 0;background:#F1F2EE;overflow-x:auto}
+.tabs2 button{flex:none;min-height:46px;padding:0 16px;border:0;border-bottom:3px solid transparent;background:none;color:#555;font:600 1.15rem/1 var(--tit)}
+.tabs2 button[aria-selected=true]{color:#E2000F;border-color:#E2000F}
+.rbody{padding:16px 18px 20px}.rbody h3{font-size:1.2rem;margin:0}.rbody .sub{color:#6b6f66;font-size:12.5px;margin:2px 0 10px}
+.kpis2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.kpis2>div{border:1px solid #E4E7DF;border-radius:4px;padding:10px 12px}
+.kpis2 small{display:block;color:#6b6f66;font-size:12.5px;margin-bottom:4px}
+.kpis2 b{font:600 1.85rem/1 var(--tit);font-variant-numeric:tabular-nums}.kpis2 .red b{color:#E2000F}
+.grid2,.grid3{display:grid;gap:14px}
+.card2{border:1px solid #E4E7DF;border-radius:4px;padding:12px 14px;min-width:0}
+.bars2{display:grid;gap:8px;margin-top:6px}
+.bars2 .r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:baseline}
+.bars2 .r b{font:600 1.05rem/1 var(--tit);font-variant-numeric:tabular-nums}
+.bars2 .r i{grid-column:1/-1;height:16px;background:#EEF0EA;border-radius:2px}
+.bars2 .r i::before{content:"";display:block;height:100%;width:var(--v);background:var(--c,#E2000F);border-radius:2px}
+.hh{width:100%;height:220px;display:block}
+.gcard .big{font:600 2.5rem/1 var(--tit);font-variant-numeric:tabular-nums;margin-top:2px}
+.gcard.down .big{color:#E2000F}.gcard.up .big{color:#2E2E2D}
+.gcard dl{display:grid;grid-template-columns:1fr auto;gap:3px 14px;margin:12px 0 0}
+.gcard dt{color:#6b6f66;font-size:12.5px}.gcard dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+@media(min-width:760px){.kpis2{grid-template-columns:repeat(4,minmax(0,1fr))}.g2a{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}.g2b{grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+<section id="bi"><div class="w">
+  <h2>Power BI: o que a liderança abre de manhã</h2>
+  <p>A camada de análise do GMS. Aqui, três páginas recriadas para a web, só com dados fictícios.</p>
+  <div class="report">
+    <div class="rhead"><b>GMS</b><span>Guaratinguetá, célula de mangueiras</span><span style="margin-left:auto">Dado fictício</span></div>
+    <div class="tabs2" role="tablist" aria-label="Páginas do relatório">
+      <button type="button" data-p="hora" aria-selected="true">Hora a hora</button>
+      <button type="button" data-p="paradas" aria-selected="false">Paradas</button>
+      <button type="button" data-p="producao" aria-selected="false">Produção x meta</button>
+    </div>
+    <div class="rbody" id="rbody"></div>
+  </div>
+</div></section>
+<script>{
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]));
+const br=n=>n.toLocaleString("pt-BR");
+function kpis(a){return '<div class="kpis2">'+a.map(([l,v,r])=>`<div class="${r?'red':''}"><small>${esc(l)}</small><b>${esc(v)}</b></div>`).join("")+"</div>";}
+function barras(rows,un){const mx=Math.max(...rows.map(r=>r[1]));return '<div class="bars2">'+rows.map(([l,v,c])=>`<div class="r"><span>${esc(l)}</span><b>${typeof v==="number"?br(v):esc(v)}${un?" "+un:""}</b><i style="--v:${Math.max(4,v/mx*100)}%${c?';--c:'+c:''}"></i></div>`).join("")+"</div>";}
+const HH={cats:["06","07","08","09","10","11","12","13"],real:[980,1180,1210,1040,1130,1260,760,1170],meta:1120};
+function combo(){const svg=$("#combo");if(!svg)return;const w=Math.max(260,svg.clientWidth||600),h=220,pl=10,pr=10,pb=26,pt=22,n=HH.cats.length,iw=(w-pl-pr)/n,bw=Math.min(48,iw*0.56),mx=Math.max(HH.meta,...HH.real)*1.2,Y=v=>pt+(h-pt-pb)*(1-v/mx),base=h-pb,my=Y(HH.meta);let s=`<line x1="${pl}" x2="${w-pr}" y1="${my}" y2="${my}" stroke="#3C3C3B" stroke-width="1.5" stroke-dasharray="5 4"/><text x="${w-pr}" y="12" text-anchor="end" font-size="11" fill="#6b6f66">meta ${(HH.meta/1000).toFixed(2).replace(".",",")} mil</text>`;HH.cats.forEach((c,i)=>{const x=pl+i*iw+(iw-bw)/2,y=Y(HH.real[i]),col=HH.real[i]>=HH.meta?"#3C3C3B":"#E2000F";s+=`<rect x="${x}" y="${y}" width="${bw}" height="${base-y}" fill="${col}" rx="2"/><text x="${x+bw/2}" y="${y-5}" text-anchor="middle" font-size="10.5" fill="#1F1F1E">${(HH.real[i]/1000).toFixed(1).replace(".",",")}</text><text x="${x+bw/2}" y="${h-8}" text-anchor="middle" font-size="11" fill="#6b6f66">${c}</text>`;});svg.setAttribute("viewBox",`0 0 ${w} ${h}`);svg.setAttribute("preserveAspectRatio","xMidYMid meet");svg.innerHTML=s;}
+const PAGES={
+ hora:()=>kpis([["Aderência","94%",1],["Real","8.730 m"],["Meta útil","9.240 m"],["Parado","86 min"]])
+  +'<div class="grid2 g2a"><div class="card2"><h3>Quanto saiu por hora, contra a meta?</h3><p class="sub">Trançagem, metros por janela</p><svg id="combo" class="hh" role="img" aria-label="Metros por hora contra a meta, em barras com a linha da meta"></svg></div>'
+  +'<div class="card2"><h3>O que mais parou a célula?</h3><p class="sub">minutos parados por motivo</p>'+barras([["Alimentação",38],["Falta de arame",22],["Set-up",14],["Manutenção",9],["Ajuste",7]],"min")+"</div></div>",
+ paradas:()=>kpis([["Tempo parado","42 h"],["% do tempo","7,8%"],["Motivo nº1","Alimentação"],["Refugo PPM","9.020"]])
+  +'<div class="grid2 g2b"><div class="card2"><h3>Onde se perde mais tempo?</h3><p class="sub">horas paradas por motivo</p>'+barras([["Alimentação",11],["Falta de arame",8],["Set-up",6],["Manutenção",5],["Reunião",3],["Ajuste",2]],"h")+"</div>"
+  +'<div class="card2"><h3>Qual turno para mais?</h3><p class="sub">horas paradas no turno</p>'+barras([["1º turno",5.3,"#2E2E2D"],["2º turno",4.9,"#2E2E2D"],["3º turno",0.3,"#2E2E2D"]],"h")+"</div></div>",
+ producao:()=>{const C=[["Mangueira","88,4%","down",81240,91900],["Montagem","100,6%","up",28020,27850],["Fittings","164,0%","up",14600,8900]];
+  return '<div class="grid3">'+C.map(([n,p,k,prod,meta])=>`<div class="card2 gcard ${k}"><h3>${n}</h3><div class="big">${p}</div><p class="sub">da meta do mês</p><dl><dt>Produzido</dt><dd>${br(prod)}</dd><dt>Meta até ontem</dt><dd>${br(meta)}</dd></dl></div>`).join("")+'</div><p class="sub" style="margin-top:12px">Produção do SAP contra a meta do mês. Vermelho abaixo da meta.</p>';}
+};
+let page="hora";
+function render(){$("#rbody").innerHTML=PAGES[page]();if(page==="hora")combo();}
+document.querySelectorAll(".tabs2 button").forEach(b=>b.addEventListener("click",()=>{page=b.dataset.p;document.querySelectorAll(".tabs2 button").forEach(x=>x.setAttribute("aria-selected",x===b));render();}));
+const ro=new ResizeObserver(()=>{if(page==="hora")combo();});ro.observe($("#bi"));
+render();
+}</script>
+<style>
+#codigo{padding-block:clamp(48px,6vw,88px)}
+.proj{display:grid;gap:22px clamp(28px,4vw,56px);margin-top:28px}
+.proj h3{font-size:1.85rem}.proj em,.par2 em{display:block;font-style:normal;color:var(--tinta2);margin:4px 0 12px}
+.lks{display:flex;flex-wrap:wrap;gap:4px 22px}.lks a{display:inline-flex;align-items:center;min-height:44px;color:var(--caneta);font-weight:600}.lks a:hover{text-decoration-thickness:2px}
+.sala{border:2px solid var(--tinta);background:#141c2e;aspect-ratio:30/17}.sala canvas{display:block;width:100%;height:100%;image-rendering:pixelated}
+.par2 article{display:flex;flex-direction:column}.par2 .lks{margin-top:auto;padding-top:6px}.par2{display:grid;gap:40px clamp(28px,5vw,72px);margin-top:clamp(34px,4.5vw,60px);padding-top:clamp(28px,3.4vw,44px);border-top:1.5px solid var(--tinta)}
+.barras{margin:18px 0 8px;display:grid;gap:14px}.barras div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:baseline}
+.barras b{font:600 1.7rem/1 var(--tit)}.barras i{grid-column:1/-1;height:26px;background:var(--campo);position:relative}.barras i::before{content:"";position:absolute;inset:0 auto 0 0;width:var(--v);background:var(--c)}
+.fita{margin:18px 0 8px;background:var(--campo);border-radius:3px;padding:6px 16px;font:500 15px/1.45 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere}
+.fita div{padding-block:9px;border-bottom:1px dashed var(--linha)}.fita div:last-child{border:0}.fita span{display:block;color:var(--tinta2)}.fita .mal{color:#A3150F}
+@media(min-width:900px){.proj{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);align-items:center}.par2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="codigo"><div class="w">
+  <h2>Código aberto</h2>
+  <article class="proj">
+    <div class="sala"><canvas id="sala" role="img" aria-label="Sala em pixel art com agentes trabalhando nas mesas e descansando no sofá."></canvas></div>
+    <div><h3>Sala de operações</h3><em>JavaScript, projeto pessoal</em>
+      <p>Uma sala em pixel art que mostra os agentes do Claude Code trabalhando. Quem está ativo fica na mesa, quem terminou vai para o sofá. Os eventos saem dos hooks na máquina e chegam à página em tempo real pelo Firebase.</p>
+      <p>A cena aqui é o próprio motor do projeto, rodando com agentes de exemplo.</p>
+      <div class="lks"><a href="https://williamnramorim.github.io/sala-de-operacoes/?demo">Abrir a sala</a><a href="https://github.com/WilliamNRAmorim/sala-de-operacoes">Ver o código</a></div></div>
+  </article>
+  <div class="par2">
+    <article><h3>Banco com threads</h3><em>Java, projeto de faculdade</em>
+      <p>Mil threads depositam R$ 10 na mesma conta ao mesmo tempo. Sem trava, uma apaga o depósito da outra. Com ReentrantLock a conta fecha, e o preço aparece no tempo.</p>
+      <div class="barras">
+        <div><span>Sem trava, em 0,15 s</span><b>R$ 1.070</b><i style="--v:10.7%;--c:#A3150F"></i></div>
+        <div><span>Com trava, em 1,26 s</span><b>R$ 10.000</b><i style="--v:100%;--c:var(--tinta)"></i></div>
+      </div>
+      <p class="nota">Resultado de uma execução. O certo é R$ 10.000, e sem trava o valor muda a cada vez.</p>
+      <div class="lks"><a href="https://github.com/WilliamNRAmorim/simulacao-banco-threads">Ver o código</a></div></article>
+    <article><h3>Catracas de shopping</h3><em>Python, projeto de faculdade</em>
+      <p>Servidor TCP que atende quatro catracas de estacionamento ao mesmo tempo, com uma thread por conexão e o estado protegido por lock. Num teste com 1.000 passagens simultâneas, todas foram contadas.</p>
+      <div class="fita" role="img" aria-label="Exemplo de mensagens trocadas entre catraca e servidor">
+        <div>CATRACA_01;carro;0<span>OK;dentro=1</span></div>
+        <div>CATRACA_03;moto;0<span>OK;dentro=2</span></div>
+        <div>CATRACA_09;carro;0<span class="mal">ERRO;Catraca inválida: CATRACA_09</span></div>
+      </div>
+      <p class="nota">A catraca manda, o servidor responde. Mensagens encurtadas.</p>
+      <div class="lks"><a href="https://github.com/WilliamNRAmorim/sistema-catracas-shopping">Ver o código</a></div></article>
+  </div>
+</div></section>
+
+<style>
+#trajetoria{padding-block:clamp(48px,6vw,88px)}
+.vida{display:grid;gap:44px clamp(36px,6vw,88px);margin-top:26px}
+.vida li{padding-block:18px;border-top:1px solid var(--maql)}.vida li:first-child{border-top:1.5px solid var(--claro)}
+.vida li b{display:block;font:600 1.5rem/1.15 var(--tit)}.vida li em{font-style:normal;color:var(--claro2);display:block;margin:2px 0 6px}.vida li p{margin:0}
+.ferr{align-self:start;background:var(--maq2);padding:22px clamp(18px,2.4vw,30px) 26px;border-radius:3px}
+.ferr dt{color:var(--claro2);margin-top:16px}.ferr dt:first-child{margin-top:0}.ferr dd{font:600 1.3rem/1.3 var(--tit)}
+@media(min-width:900px){.vida{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+</style>
+<section class="maq" id="trajetoria"><div class="w">
+  <h2>Trajetória</h2>
+  <div class="vida">
+    <ol>
+      <li><b>Danfoss Power Solutions</b><em>Estagiário em Guaratinguetá, julho de 2025 a dezembro de 2026</em><p>Automatizei processo de fábrica com Power Platform e fui responsável pelo desenvolvimento do GMS, do levantamento no chão de fábrica ao suporte.</p></li>
+      <li><b>Ativa, assistência autorizada Apple</b><em>Estagiário em Lorena, outubro de 2024 a julho de 2025</em><p>Manutenção de aparelhos Apple, com certificação oficial da marca.</p></li>
+      <li><b>Engenharia de Computação, UNISAL</b><em>Lorena, concluída em dezembro de 2026</em><p>Fui monitor de Introdução à Programação em 2024, com cerca de 30 alunos por semana.</p></li>
+      <li><b>Maratona SBC de Programação 2024</b><em>1º lugar na fase local, 20º na regional do Vale do Paraíba</em><p>Competição de algoritmos e estruturas de dados.</p></li>
+    </ol>
+    <dl class="ferr">
+      <dt>Power Platform</dt><dd>Power Apps, Power Automate, Copilot Studio</dd>
+      <dt>Dados</dt><dd>Power BI com DAX e modelagem semântica, SQL Server, SharePoint, SAP</dd>
+      <dt>Código</dt><dd>Python, JavaScript, Java</dd>
+      <dt>Idiomas</dt><dd>Português e inglês intermediário</dd>
+    </dl>
+  </div>
+</div></section>
+
+<style>
+#contato{position:relative;overflow:hidden;background:#C6CDA7}
+#contato .w{position:relative;z-index:1;padding-block:clamp(48px,6vw,92px)}
+#contato img{width:100%;max-width:none;height:230px;object-fit:cover;object-position:100% 50%}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:22px 0 18px}
+.mail a{display:inline-flex;align-items:center;min-height:44px;font:600 clamp(1.45rem,1rem + 2.3vw,2.3rem)/1.1 var(--tit);color:var(--caneta);overflow-wrap:anywhere}
+#contato .lks a{color:var(--tinta)}
+@media(min-width:760px){#contato img{position:absolute;inset:0;height:100%;-webkit-mask:linear-gradient(90deg,transparent 30%,#000 62%);mask:linear-gradient(90deg,transparent 30%,#000 62%)}#contato .w>*{max-width:58%}}
+footer{padding-block:22px 30px}footer p{max-width:88ch;color:var(--claro2)}
+</style>
+<section id="contato">
+  <div class="w"><div>
+    <h2>Vamos conversar</h2>
+    <p style="margin-top:14px">Se tem processo vivendo no papel ou na planilha por aí, me escreve.</p>
+    <div class="mail"><a href="mailto:williamamorim089@gmail.com" id="email">williamamorim089@gmail.com</a><button type="button" class="bt" id="copiar">Copiar e-mail</button></div>
+    <div class="lks"><a href="https://www.linkedin.com/in/william-amorim089">LinkedIn</a><a href="https://github.com/WilliamNRAmorim">GitHub</a><a href="https://www.instagram.com/uiu.amorim">Instagram</a></div>
+  </div></div>
+  <img src="img/conexao.webp" width="1584" height="396" loading="lazy" alt="Mangueira de trama de aço com conexão prensada.">
+</section>
+</main>
+<footer class="maq"><div class="w"><p class="nota">O GMS é um sistema interno da Danfoss. As telas interativas desta página foram recriadas para a web com dados fictícios. As fotos da ficha, da torre e da mangueira são ilustrativas, geradas por IA, e não mostram a fábrica.</p></div></footer>
+
+<script>
+{ // Tablet, painel da célula e torre dividem o mesmo estado, como no GMS: o que é apontado na estação aparece no painel.
+const $=i=>document.getElementById(i), ETAPAS=['Mandril','Tubo','Trançagem','Cobertura','Bandagem','Vulcanização','Debandagem','Extração'], MOTIVOS=['Falta de material','Manutenção','Setup'], AQUI=2, PREV={A:60,B:50,C:40};
+const op=(n,item)=>({n:String(n).padStart(4,'0'),item});
+let cel, eventos, sel, seg;
+const inicio=()=>{ seg=37800;
+  cel=[{o:op(14,'A'),t:20,f:[op(15,'C'),op(16,'B')]},{o:op(13,'C'),t:35,f:[]},{o:op(9,'B'),t:70,f:[op(10,'A'),op(11,'C'),op(12,'B')]},{o:null,t:0,f:[]},{o:op(8,'A'),t:25,f:[]},{o:op(5,'B'),t:50,f:[op(6,'A'),op(7,'C')],p:{m:'Manutenção',s:seg-252}},{o:null,t:0,f:[]},{o:op(4,'C'),t:15,f:[]}]
+    .map((e,i)=>({nome:ETAPAS[i],o:e.o,ini:seg-e.t*60,f:e.f,p:e.p||null}));
+  eventos=[{s:seg-252,x:'Vulcanização parou por manutenção'},{s:seg-840,x:'OP 0008 apontada na Cobertura'}]; sel=cel[AQUI].o.n; };
+const hora=(s,c)=>[s/3600,s/60%60,s%60].slice(0,c?3:2).map(v=>String(Math.floor(v)).padStart(2,'0')).join(':');
+const idade=s=>{const m=Math.floor(s/60);return m<60?m+' min':Math.floor(m/60)+'h'+String(m%60).padStart(2,'0')};
+const cron=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const lista=()=>[cel[AQUI].o,...cel[AQUI].f].filter(Boolean), valor=()=>parseFloat($('metros').value.replace(',','.'))||0;
+const num=v=>v.toLocaleString('pt-BR',{minimumFractionDigits:1,maximumFractionDigits:1});
+
+function desenhaTablet(msg){
+  const l=lista(), o=l.find(x=>x.n===sel);
+  $('ops').innerHTML=l.map(x=>`<button type="button" data-op="${x.n}" aria-pressed="${x.n===sel}"><b>OP ${x.n}</b><span>Item ${x.item}, ${PREV[x.item]} m</span></button>`).join('')||'<button type="button" data-op="reset"><b>Fila vazia</b><span>Recomeçar</span></button>';
+  const v=valor(), fora=o&&v>0&&Math.abs(v-PREV[o.item])>2, a=$('aviso'), sub=$('sub');
+  if(msg){a.className=msg.c;a.innerHTML=msg.h}
+  else if(!o){a.className='';a.textContent='Todas as ordens desta etapa foram apontadas.'}
+  else if(fora){a.className='atencao';a.textContent=`Fora da faixa de ${PREV[o.item]-2} a ${PREV[o.item]+2} m. Confira, mas pode apontar.`}
+  else{a.className='';a.textContent=v>0?'Dentro da faixa.':`Digite a metragem. O previsto é ${PREV[o.item]} m.`}
+  $('visor').className='visor'+(msg&&msg.c==='erro'?' erro':fora&&!msg?' atencao':'');
+  if(sub)sub.textContent=o?`OP ${o.n}${v>0?', '+num(v)+' m':''}`:'';
+}
+function tecla(k){
+  const i=$('metros'); let t=i.value;
+  if(k==='limpar')t='';else if(k==='apaga')t=t.slice(0,-1);
+  else if(k===',')t=t.includes(',')?t:(t||'0')+',';
+  else if(/^\d{1,3}$/.test(t+k)||/^\d{1,3},\d$/.test(t+k))t+=k;else if(/,\d$/.test(t))t=k;
+  i.value=t; desenhaTablet();
+}
+function apontar(){
+  const e=cel[AQUI], prox=cel[AQUI+1], o=lista().find(x=>x.n===sel), v=valor();
+  if(!o)return;
+  if(!(v>0)){desenhaTablet({c:'erro',h:'Sem metragem não dá para apontar, porque aí o dado não existe.'});return}
+  if(e.o===o){e.o=e.f.shift()||null;e.ini=seg}else e.f=e.f.filter(x=>x!==o);
+  if(prox.o)prox.f.push(o);else{prox.o=o;prox.ini=seg}
+  eventos.unshift({s:seg,x:`OP ${o.n} apontada na Trançagem, ${num(v)} m`});
+  sel=lista()[0]?.n; $('metros').value='';
+  desenhaTablet({c:'ok',h:`OP ${o.n} apontada. A Cobertura já recebeu. <a href="#painel">Ver no painel</a>`}); desenhaPainel();
+}
+function desenhaPainel(){
+  $('etapas').innerHTML=cel.map(e=>{const c=e.p?'par':e.o?'prod':'';
+    return `<li class="${c}"><b>${e.nome}</b><span class="e">${e.p?'Parada, '+e.p.m.toLowerCase():e.o?'Em produção':'Aguardando'}</span><span class="o">${e.o?'OP '+e.o.n:''}</span><span class="f${e.f.length>2?' cheia':''}" title="${e.f.length} na fila"${e.f.length?` role="img" aria-label="${e.f.length} na fila"`:''}>${'<i></i>'.repeat(Math.min(e.f.length,4))}</span><span class="t">${e.p?cron(seg-e.p.s):e.o?idade(seg-e.ini):''}</span></li>`}).join('');
+  const par=cel.filter(e=>e.p), cheia=cel.filter(e=>e.f.length>2);
+  $('alertas').innerHTML=[...par.map(e=>`<li class="verm">${e.nome} parada por ${e.p.m.toLowerCase()}, desde ${hora(e.p.s)}</li>`),...cheia.map(e=>`<li class="ambar">${e.nome} com ${e.f.length} ordens na fila</li>`)].join('')||'<li class="verde">Tudo rodando, nenhuma fila crítica</li>';
+  $('eventos').innerHTML=eventos.slice(0,4).map(e=>`<li><span>${hora(e.s)}</span>${e.x}</li>`).join('');
+  $('painel').dataset.luz=par.length?'verm':cheia.length?'ambar':'verde'; botao();
+}
+const botao=()=>{const e=cel[+$('s-etapa').value],b=$('b-parar');b.textContent=e.p?'Retomar etapa':'Parar etapa';b.className=e.p?'volta':'';$('s-motivo').disabled=!!e.p;if(e.p)$('s-motivo').value=e.p.m};
+$('pad').innerHTML=[['7','8','9'],['4','5','6'],['1','2','3'],[',','0','apaga']].flat().map(k=>`<button type="button" data-k="${k}"${k==='apaga'?' aria-label="Apagar"':k===','?' aria-label="Vírgula"':''}>${k==='apaga'?'<svg width="26" height="20" viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M8 2h16v16H8L2 10zM13 7l6 6m0-6-6 6"/></svg>':k}</button>`).join('')+'<button type="button" class="limpar" data-k="limpar">Limpar</button><button type="button" class="apontar" id="apontar">Apontar<small id="sub"></small></button>';
+$('s-etapa').innerHTML=ETAPAS.map((n,i)=>`<option value="${i}"${i===5?' selected':''}>${n}</option>`).join('');
+$('s-motivo').innerHTML=MOTIVOS.map(m=>`<option>${m}</option>`).join('');
+$('pad').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.id==='apontar'?apontar():tecla(b.dataset.k)});
+$('ops').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.op==='reset'){inicio();$('metros').value='57,0';desenhaPainel()}else sel=b.dataset.op;desenhaTablet()});
+$('metros').addEventListener('input',e=>{e.target.value=e.target.value.replace('.',',').replace(/[^\d,]/g,'').replace(/^(\d{0,3})\d*(,?\d?).*$/,'$1$2');desenhaTablet()});
+$('metros').addEventListener('keydown',e=>{if(e.key==='Enter')apontar()});
+$('s-etapa').addEventListener('change',botao);
+$('b-parar').addEventListener('click',()=>{const e=cel[+$('s-etapa').value];
+  if(e.p){eventos.unshift({s:seg,x:`${e.nome} voltou depois de ${cron(seg-e.p.s)}`});e.ini+=seg-e.p.s;e.p=null}
+  else{e.p={m:$('s-motivo').value,s:seg};eventos.unshift({s:seg,x:`${e.nome} parou por ${e.p.m.toLowerCase()}`})} desenhaPainel()});
+inicio();desenhaTablet();desenhaPainel();
+setInterval(()=>{seg++;$('relogio').textContent=hora(seg,1);const t=$('etapas').children;cel.forEach((e,i)=>{if(e.p&&t[i])t[i].lastElementChild.textContent=cron(seg-e.p.s)})},1000);
+
+$('copiar').addEventListener('click',async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText('williamamorim089@gmail.com');b.textContent='Copiado'}catch{const r=document.createRange();r.selectNodeContents($('email'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selecionado'}setTimeout(()=>b.textContent='Copiar e-mail',2200)});
+}
+</script>
+<script>
+/* Motor da Sala de Operações, de github.com/WilliamNRAmorim/sala-de-operacoes */
+/* Cena pixel-art da sala (canvas). Tudo vem de CFG.sala (config.json): paredes, móveis, mesas, lugares.
+   Cada agente vira um personagem: entra pela porta da esquerda, senta numa mesa e trabalha;
+   ao terminar, atravessa a porta e vai para o sofá. Sessões ficam em pé na frente do escritório. */
+const Cena = (function () {
+  const T = 16, S = 3;
+  let cv, cx, bg, bx, CFG = {}, SALA = {}, W = 30, H = 17, ENT = new Map(), primeira = true, rodando = false, ult = 0, relogio = 0, extras = { sofa: 0, mesa: 0 };
+
+  const mk = (w, h) => { const c = document.createElement('canvas'); c.width = w * T * S; c.height = h * T * S; const x = c.getContext('2d'); x.setTransform(S, 0, 0, S, 0, 0); x.imageSmoothingEnabled = false; return [c, x]; };
+  const col = k => (SALA.cores || {})[k] || '#f0f';
+  function R(c, x, y, w, h, color) { c.fillStyle = color; c.fillRect(Math.round(x * T), Math.round(y * T), Math.max(1, Math.round(w * T)), Math.max(1, Math.round(h * T))); }
+  function P(c, x, y, w, h, color) { c.fillStyle = color; c.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h)); }
+  const hash = n => { const s = Math.sin(n * 127.1) * 43758.5453; return s - Math.floor(s); };
+
+  /* ---------- móveis (camada estática) ---------- */
+  const mov = {
+    planta(c, m) {
+      const px = m.x * T, py = m.y * T, pot = py + 16;
+      for (let i = -4; i <= 4; i++) { const h = 20 - Math.abs(i) * 3 - (i % 2 ? 2 : 0); P(c, px + i * 2, pot - h, 2, h, i % 2 ? col('planta') : col('plantaEscura')); }
+      P(c, px - 9, pot - 3, 18, 3, col('plantaEscura'));
+      P(c, px - 7, pot, 14, 10, col('vaso')); P(c, px - 8, pot, 16, 2, '#a87445');
+    },
+    estante(c, m) {
+      const l = m.l || 3, x = m.x * T, y = m.y * T, w = l * T;
+      P(c, x, y, w, 26, '#7a4e2a'); P(c, x + 2, y + 2, w - 4, 10, '#3a2412'); P(c, x + 2, y + 14, w - 4, 10, '#3a2412');
+      const cores = ['#d33', '#3a7', '#37d', '#eb3', '#eee', '#a4c', '#e83'];
+      for (let row = 0; row < 2; row++) { let bxp = x + 3; let i = 0; while (bxp < x + w - 6) { const bw = 2 + Math.floor(hash(m.x * 7 + row * 3 + i) * 2), bh = 6 + Math.floor(hash(i + row * 9 + m.y) * 4); P(c, bxp, y + 2 + row * 12 + (10 - bh), bw, bh, cores[Math.floor(hash(i * 3 + row + m.x) * cores.length)]); bxp += bw + 1; i++; } }
+      P(c, x, y + 12, w, 2, '#a87445'); P(c, x, y + 24, w, 2, '#a87445');
+    },
+    relogio(c, m) { const x = m.x * T, y = m.y * T; c.fillStyle = '#d33'; c.beginPath(); c.arc(x, y, 8, 0, 7); c.fill(); c.fillStyle = '#fff'; c.beginPath(); c.arc(x, y, 6, 0, 7); c.fill(); P(c, x - 0.5, y - 5, 1, 5, '#222'); P(c, x, y, 4, 1, '#222'); },
+    quadro(c, m) { const x = m.x * T, y = m.y * T; P(c, x, y, 22, 26, col('moldura')); P(c, x + 2, y + 2, 18, 22, '#2a2030'); P(c, x + 5, y + 6, 8, 10, '#c9a36b'); P(c, x + 9, y + 14, 6, 8, '#6b4a8a'); },
+    quadroG(c, m) { const x = m.x * T, y = m.y * T; P(c, x, y, 50, 24, col('moldura')); P(c, x + 2, y + 2, 46, 20, '#d8c9a0'); const cs = ['#c0392b', '#e67e22', '#2c3e50', '#27ae60', '#f1c40f']; for (let i = 0; i < 12; i++) P(c, x + 3 + i * 3.6, y + 4 + hash(i) * 8, 3, 6 + hash(i + 4) * 8, cs[i % 5]); },
+    sofaH(c, m) {
+      const x = m.x * T, y = m.y * T, w = m.w * T, h = m.h * T, baixo = m.y > 10;
+      const costas = baixo ? y + h * 0.55 : y, ch = h * 0.45;
+      P(c, x, y, w, h, col('sofaEscuro'));
+      P(c, x, costas, w, ch, col('sofa')); P(c, x, baixo ? y : y + ch, w, h * 0.55, col('sofa'));
+      P(c, x, y, 4, h, col('sofaEscuro')); P(c, x + w - 4, y, 4, h, col('sofaEscuro'));
+      P(c, x + w / 2 - 0.5, baixo ? y : y + ch, 1, h * 0.55, col('sofaEscuro'));
+    },
+    sofaV(c, m) {
+      const x = m.x * T, y = m.y * T, w = m.w * T, h = m.h * T, dir = m.x > 24 ? 1 : 0;
+      P(c, x, y, w, h, col('sofaEscuro')); P(c, dir ? x : x + w * 0.4, y, w * 0.6, h, col('sofa'));
+      P(c, x, y, w, 4, col('sofaEscuro')); P(c, x, y + h - 4, w, 4, col('sofaEscuro'));
+      P(c, x, y + h / 2 - 0.5, w, 1, col('sofaEscuro'));
+    },
+    mesaCafe(c, m) {
+      const x = m.x * T, y = m.y * T, w = m.w * T, h = m.h * T;
+      P(c, x, y, w, h, col('mesaBorda')); P(c, x + 2, y + 2, w - 4, h - 6, col('mesa'));
+      P(c, x + w / 2 - 4, y + h / 2 - 5, 7, 7, '#e8e8ee'); P(c, x + w / 2 + 3, y + h / 2 - 3, 3, 3, '#e8e8ee');
+    },
+    lixeira(c, m) { const x = m.x * T, y = m.y * T; P(c, x - 5, y, 10, 12, '#9aa0aa'); P(c, x - 6, y - 1, 12, 2, '#c3c8d0'); P(c, x - 3, y + 2, 1, 8, '#7b818b'); P(c, x + 2, y + 2, 1, 8, '#7b818b'); },
+    balcao(c, m) { const x = m.x * T, y = m.y * T, w = m.w * T, h = m.h * T; P(c, x, y, w, h, col('mesaBorda')); P(c, x, y, w, h * 0.45, col('mesa')); P(c, x + w * 0.1, y + 2, 7, 6, '#e8e8ee'); }
+  };
+
+  function desenharFundo() {
+    const c = bx; c.clearRect(0, 0, W * T, H * T);
+    R(c, 0, 0, W, H, col('paredeTopo'));
+    // piso madeira (escritório)
+    c.save(); c.beginPath(); c.rect(1 * T, 4 * T, 16 * T, 12 * T); c.clip();
+    for (let ty = 4; ty < 16; ty++) for (let b = -2; b < 18; b += 2) {
+      const x = b + (ty % 2), k = Math.floor(hash(x * 3 + ty * 11) * 2);
+      R(c, x, ty, 2, 1, k ? col('madeira1') : col('madeira2')); R(c, x + 1.94, ty, 0.06, 1, col('madeiraLinha')); R(c, x, ty + 0.94, 2, 0.06, col('madeiraLinha'));
+    }
+    c.restore();
+    // piso lounge + xadrez
+    R(c, 18, 4, 11, 12, col('lounge'));
+    c.save(); c.beginPath(); c.rect(18 * T, 4 * T, 11 * T, 12 * T); c.clip();
+    const q = 12; for (let i = 0; i < Math.ceil(11 * T / q); i++) for (let j = 0; j < 2; j++) P(c, 18 * T + i * q, 16 * T - 2 * q + j * q, q, q, (i + j) % 2 ? col('xadrez1') : col('xadrez2'));
+    c.restore();
+    // paredes de cima e divisória
+    R(c, 1, 1, 28, 3, col('parede')); R(c, 1, 3.7, 28, 0.3, col('rodape'));
+    const p = SALA.porta || { y1: 8, y2: 10.5 };
+    R(c, 17, 0, 1, p.y1, col('paredeTopo')); R(c, 17.15, 4, 0.7, p.y1 - 4, col('parede')); R(c, 17, 4, 0.15, p.y1 - 4, col('rodape'));
+    R(c, 17, p.y2, 1, 16 - p.y2, col('paredeTopo')); R(c, 17.15, p.y2, 0.7, 16 - p.y2, col('parede'));
+    R(c, 17, 0, 1, 4, col('paredeTopo'));
+    // sombra sob a parede
+    c.globalAlpha = .18; R(c, 1, 4, 16, 0.25, '#000'); R(c, 18, 4, 11, 0.25, '#000'); c.globalAlpha = 1;
+    (SALA.moveis || []).forEach(m => (mov[m.t] || (() => {}))(c, m));
+    c.strokeStyle = '#05070d'; c.lineWidth = 2; c.strokeRect(1, 1, W * T - 2, H * T - 2);
+  }
+
+  /* ---------- lugares ---------- */
+  const mesas = () => (SALA.mesas || []).map(m => ({ m, x: (m.x + 1.8) * T, y: (m.y + 2) * T + 8, gx: (m.x + 3.6 + 0.7) * T, baixa: m.y > (SALA.corredorY || 9.2) }));
+  const sofas = () => (SALA.lugaresSofa || []).map(l => ({ x: l.x * T, y: l.y * T, sentado: !!l.sentado, olha: l.olha || 'frente' }));
+  const sessoesL = () => (SALA.lugaresSessao || []).map(l => ({ x: l.x * T, y: l.y * T }));
+  const gaps = () => [1.5, 6.3, 11.3, 16.1].map(g => g * T);
+  const nearGap = x => gaps().reduce((a, b) => Math.abs(b - x) < Math.abs(a - x) ? b : a);
+
+  function rota(e, zona, slot) {
+    const cy = (SALA.corredorY || 9.2) * T, pt = SALA.porta || {}, fx = (SALA.faixas || {});
+    const dO = { x: (pt.xEscritorio || 16.6) * T, y: cy }, dL = { x: (pt.xLounge || 18.8) * T, y: cy };
+    const laneX = (fx.x || 19.4) * T, cima = (fx.cima || 6.6) * T, baixo = (fx.baixo || 14.4) * T;
+    const pts = [], add = (x, y) => pts.push({ x, y });
+    const doLounge = e.x > 17.6 * T;
+    if (!doLounge) {
+      if (e.y > cy + 2 * T) { const g = nearGap(e.x); add(g, e.y); add(g, cy); }
+      else add(e.x, cy);
+    } else {
+      const lane = e.y < cy + 0.3 * T ? cima : baixo;
+      add(e.x, lane); add(laneX, lane); add(laneX, cy); add(dL.x, cy); add(dO.x, cy);
+    }
+    if (zona === 'mesa') {
+      if (slot.baixa) { add(slot.gx, cy); add(slot.gx, slot.y + 14); add(slot.x, slot.y + 14); add(slot.x, slot.y); }
+      else { add(slot.x, cy); add(slot.x, slot.y); }
+    } else if (zona === 'sessao') {
+      const g = nearGap(slot.x); add(g, cy); add(g, slot.y); add(slot.x, slot.y);
+    } else {
+      add(dO.x, cy); add(dL.x, cy); add(laneX, cy);
+      const lane = slot.y <= cy + 0.2 * T ? cima : baixo;
+      add(laneX, lane); add(slot.x, lane); add(slot.x, slot.y);
+    }
+    return pts.filter((p, i) => !i || Math.hypot(p.x - pts[i - 1].x, p.y - pts[i - 1].y) > 0.5);
+  }
+
+  /* ---------- sincronização ---------- */
+  function sync(lista) {
+    if (!SALA.mesas) return;
+    const ids = new Set(lista.map(i => i.id));
+    for (const id of [...ENT.keys()]) if (!ids.has(id)) ENT.delete(id);
+    const M = mesas(), SF = sofas(), SS = sessoesL();
+    const lugares = { mesa: M, sofa: SF, sessao: SS };
+    const quer = it => it.tipo === 'sessao' ? 'sessao' : (it.estado === 'done' ? 'sofa' : 'mesa');
+    const usado = { mesa: new Set(), sofa: new Set(), sessao: new Set() };
+    for (const it of lista) { const e = ENT.get(it.id); if (e && e.zona === quer(it) && e.idx != null) usado[e.zona].add(e.idx); }
+    extras = { sofa: 0, mesa: 0 };
+    for (const it of lista) {
+      let e = ENT.get(it.id); const z = quer(it);
+      if (!e) { const en = SALA.entrada || { x: 1.4, y: 9.2 }; e = { id: it.id, x: en.x * T, y: en.y * T, path: [], zona: null, idx: null, sentado: false, dir: 'frente', mov: false, t0: Math.random() * 5 }; ENT.set(it.id, e); e.novo = true; }
+      e.item = it; e.info = it.info; e.estado = it.estado; e.rotulo = it.rotulo; e.sub = it.sub;
+      if (e.zona !== z || e.idx == null) {
+        let idx = -1; const L = lugares[z];
+        for (let i = 0; i < L.length; i++) if (!usado[z].has(i)) { idx = i; break; }
+        if (idx < 0) { e.zona = z; e.idx = null; e.escondido = true; extras[z === 'sofa' ? 'sofa' : 'mesa']++; continue; }
+        usado[z].add(idx); e.zona = z; e.idx = idx; e.escondido = false;
+        const slot = L[idx];
+        if (primeira) { e.x = slot.x; e.y = slot.y; e.path = []; }
+        else { e.path = rota(e, z, slot); }
+        e.sentado = z === 'mesa' ? true : (z === 'sofa' ? slot.sentado : false);
+        e.dir = z === 'mesa' ? 'costas' : (z === 'sofa' ? slot.olha : 'frente');
+      }
+    }
+    primeira = false;
+  }
+  function reset() { ENT.clear(); primeira = true; }
+  // fx, fy = posição do clique como fração (0..1) do canvas; devolve o item do personagem mais próximo
+  function pick(fx, fy) {
+    const x = fx * W * T, y = fy * H * T; let melhor = null, dm = 1e9;
+    ENT.forEach(e => { if (e.escondido) return; const dx = Math.abs(x - e.x), dy = y - (e.y - 12); if (dx < 14 && dy > -16 && dy < 18) { const d = dx + Math.abs(dy); if (d < dm) { dm = d; melhor = e.item; } } });
+    return melhor;
+  }
+
+  /* ---------- personagem ---------- */
+  // Cada tipo pode ter o próprio sprite (tipos.<nome>.sprite); senão vale o sprite global.
+  const spriteDe = e => e.info.sprite || CFG.sprite || {};
+  function linhas(e) {
+    const s = spriteDe(e), base = s.pixels || [];
+    if (e.dir !== 'costas') return base;
+    const letras = s.rostoLetras || ['s', 'e'], n = s.linhasRosto || 5, sub = s.costasLetra || 'h';
+    return base.map((r, i) => i < n ? [...r].map(ch => letras.includes(ch) ? sub : ch).join('') : r);
+  }
+  function desenharPessoa(c, e, t) {
+    const sp = spriteDe(e), perna = sp.letraPerna || 'p';
+    const rows = linhas(e), sc = (SALA.escalaPersonagem || 2), pal = { h: e.info.cabelo || '#333', s: (CFG.paleta || {}).pele, e: (CFG.paleta || {}).olho, c: e.info.cor || '#88f', p: (CFG.paleta || {}).calca, ...(sp.paleta || {}) };
+    const w = Math.max(...rows.map(r => r.length)), n = e.sentado ? Math.min(9, rows.length) : rows.length;
+    const trab = e.zona === 'mesa' && e.estado === 'work' && !e.mov;
+    const passo = e.mov ? Math.floor(t * 8) % 2 : 0;
+    const bob = e.mov ? (passo ? 1 : 0) : (trab ? (Math.floor(t * 4) % 2 ? 1 : 0) : 0);
+    const x0 = Math.round(e.x - w * sc / 2), y0 = Math.round(e.y - n * sc - bob);
+    if (!e.sentado) { c.globalAlpha = .25; P(c, e.x - 8, e.y - 1, 16, 3, '#000'); c.globalAlpha = 1; }
+    for (let j = 0; j < n; j++) {
+      const row = rows[j];
+      for (let i = 0; i < row.length; i++) {
+        const k = pal[row[i]]; if (!k) continue;
+        let dx = 0; if (e.mov && j >= rows.length - 2 && row[i] === perna) dx = (passo ? 1 : -1) * (i < w / 2 ? -1 : 1);
+        P(c, x0 + (i + dx) * sc, y0 + j * sc, sc, sc, k);
+      }
+    }
+    return { topo: y0, x: e.x };
+  }
+  function texto(c, s, x, y, cor, tam) {
+    c.font = `bold ${tam || 4.6}px "Courier New", monospace`; c.textAlign = 'center'; c.lineWidth = 1.4; c.strokeStyle = 'rgba(8,10,20,.95)'; c.strokeText(s, x, y); c.fillStyle = cor; c.fillText(s, x, y);
+  }
+
+  /* ---------- quadro a quadro ---------- */
+  function desenharMesas(c, t) {
+    const ocupada = {}; ENT.forEach(e => { if (e.zona === 'mesa' && e.idx != null) ocupada[e.idx] = e; });
+    mesas().forEach((s, i) => {
+      const m = s.m, x = m.x * T, y = m.y * T, e = ocupada[i];
+      P(c, x, y, 3.6 * T, 1.35 * T, col('mesa')); P(c, x, y + 1.35 * T, 3.6 * T, 0.65 * T, col('mesaBorda')); P(c, x, y + 1.35 * T, 3.6 * T, 1, '#00000030');
+      // monitor
+      const mx = Math.round(x + 1.8 * T - 11), my = Math.round(y + 1);
+      P(c, mx, my, 22, 17, col('monitor')); P(c, mx + 8, my + 17, 6, 3, '#9aa0aa'); P(c, mx + 3, my + 20, 16, 1, '#7b818b');
+      const tela = e ? (e.estado === 'sumido' ? col('telaSumida') : col('tela')) : col('telaOff');
+      P(c, mx + 2, my + 2, 18, 11, tela);
+      if (e && e.estado !== 'sumido') { c.globalAlpha = .55; for (let k = 0; k < 4; k++) { const w = 5 + Math.floor(hash(k + Math.floor(t * 2) * 1.7) * 9); P(c, mx + 3, my + 3 + k * 2.5, w, 1, '#0a3a1f'); } c.globalAlpha = 1; }
+      P(c, Math.round(x + 1.8 * T - 8), Math.round(y + 22), 16, 5, '#e6e9ee'); P(c, Math.round(x + 1.8 * T + 11), Math.round(y + 23), 3, 4, '#e6e9ee');
+      // cadeira
+      P(c, Math.round(x + 1.8 * T - 9), Math.round((m.y + 2) * T - 3), 18, 15, '#3f7a4b'); P(c, Math.round(x + 1.8 * T - 8), Math.round((m.y + 2) * T - 2), 16, 4, col('cadeira'));
+    });
+  }
+  function quadro(t) {
+    cx.clearRect(0, 0, W * T, H * T);
+    cx.drawImage(bg, 0, 0, W * T, H * T);
+    desenharMesas(cx, t);
+    const lista = [...ENT.values()].filter(e => !e.escondido).sort((a, b) => a.y - b.y);
+    const marcas = [];
+    for (const e of lista) { const r = desenharPessoa(cx, e, t); marcas.push({ e, r }); }
+    for (const { e, r } of marcas) {
+      const trab = e.estado === 'work' && !e.mov && e.zona !== 'sofa';
+      if (trab || e.estado === 'sumido') { const bal = e.estado === 'sumido' ? '❓' : (e.info.balao || '…'); cx.font = '7px sans-serif'; cx.textAlign = 'center'; cx.fillText(bal, e.x + 9, r.topo - 2 + Math.round(Math.sin(t * 4) * 1.2)); }
+      if (e.zona === 'sofa' && !e.mov) { cx.font = '6px sans-serif'; cx.textAlign = 'center'; cx.fillText('✓', e.x + 9, r.topo - 1); }
+      texto(cx, e.rotulo, e.x, e.y + 7, '#fff'); if (e.sub) texto(cx, e.sub, e.x, e.y + 12, '#aab3d6', 3.8);
+    }
+    if (extras.sofa) texto(cx, `+${extras.sofa} no sofá`, 24 * T, 5 * T, '#fff', 5);
+    if (extras.mesa) texto(cx, `+${extras.mesa} sem mesa`, 9 * T, 3.3 * T, '#ffd23f', 5);
+  }
+  function passo(ts) {
+    const dt = Math.min(0.05, (ts - ult) / 1000 || 0.016); ult = ts; relogio += dt;
+    ENT.forEach(e => {
+      e.mov = false;
+      if (e.path.length) {
+        const p = e.path[0], dx = p.x - e.x, dy = p.y - e.y, d = Math.hypot(dx, dy), v = 62 * dt;
+        if (d <= v) { e.x = p.x; e.y = p.y; e.path.shift(); } else { e.x += dx / d * v; e.y += dy / d * v; }
+        e.mov = true; e.dir = Math.abs(dy) > Math.abs(dx) && dy < 0 ? 'costas' : 'frente';
+      } else if (e.zona === 'mesa') e.dir = 'costas';
+      else if (e.zona === 'sofa') { const s = sofas()[e.idx]; if (s) e.dir = s.olha; } else e.dir = 'frente';
+    });
+    quadro(relogio);
+    if (ativo) requestAnimationFrame(passo); else rodando = false;
+  }
+  // Adaptação para o portfólio: a cena só anima enquanto aparece na tela.
+  let ativo = true;
+  function ativar(v) { ativo = v; if (v && !rodando) { rodando = true; ult = performance.now(); requestAnimationFrame(passo); } }
+
+  function init(canvas, cfg) {
+    cv = canvas; setCfg(cfg);
+    if (!rodando) { rodando = true; requestAnimationFrame(passo); }
+  }
+  function setCfg(cfg) {
+    CFG = cfg || {}; SALA = CFG.sala || {}; W = SALA.largura || 30; H = SALA.altura || 17;
+    cv.width = W * T * S; cv.height = H * T * S;
+    cx = cv.getContext('2d'); cx.setTransform(S, 0, 0, S, 0, 0); cx.imageSmoothingEnabled = false;
+    [bg, bx] = mk(W, H); desenharFundo();
+  }
+  return { init, setCfg, sync, reset, pick, ativar };
+})();
+const SALA_CFG = {
+  "sala": {
+  "largura": 30,
+  "altura": 17,
+  "escalaPersonagem": 2,
+  "cores": {"paredeTopo":"#141c2e","parede":"#22304a","rodape":"#16203a","madeira1":"#8a5a34","madeira2":"#7d4f2c","madeiraLinha":"#6a4224","lounge":"#3b6ea5","xadrez1":"#2b2b2b","xadrez2":"#cfcfcf","mesa":"#c8935a","mesaBorda":"#8c5f35","cadeira":"#5da56a","sofa":"#a3234f","sofaEscuro":"#7d1a3b","moldura":"#b87c4a","planta":"#2e7d4f","plantaEscura":"#1f5c38","vaso":"#8a5a34","monitor":"#cfd3d8","tela":"#3ddc84","telaOff":"#1b2230","telaSumida":"#ff5d73"},
+  "entrada": {"x":1.4,"y":9.2},
+  "corredorY": 9.2,
+  "porta": {"y1":8,"y2":10.5,"xEscritorio":16.6,"xLounge":18.8},
+  "faixas": {"x":19.4,"cima":6.6,"baixo":14.4},
+  "mesas": [{"x":2,"y":4.5},{"x":7,"y":4.5},{"x":12,"y":4.5},{"x":2,"y":10.8},{"x":7,"y":10.8},{"x":12,"y":10.8}],
+  "lugaresSessao": [{"x":3,"y":15.4},{"x":5.6,"y":15.4},{"x":8.2,"y":15.4},{"x":10.8,"y":15.4},{"x":13.4,"y":15.4},{"x":15.6,"y":15.4}],
+  "lugaresSofa": [{"x":23.3,"y":8.9,"sentado":true,"olha":"frente"},{"x":25.3,"y":8.9,"sentado":true,"olha":"frente"},{"x":23.3,"y":13.5,"sentado":true,"olha":"costas"},{"x":25.3,"y":13.5,"sentado":true,"olha":"costas"},{"x":20.75,"y":10.2,"sentado":true,"olha":"frente"},{"x":20.75,"y":11.8,"sentado":true,"olha":"frente"},{"x":27.75,"y":10.2,"sentado":true,"olha":"frente"},{"x":27.75,"y":11.8,"sentado":true,"olha":"frente"},{"x":21,"y":15.4},{"x":23,"y":15.4},{"x":25,"y":15.4},{"x":27,"y":15.4},{"x":22,"y":5.7},{"x":24.5,"y":5.7},{"x":27,"y":5.7}],
+  "moveis": [{"t":"planta","x":1.3,"y":2.2},{"t":"estante","x":3.6,"y":1.1,"l":3},{"t":"relogio","x":8.4,"y":1.5},{"t":"estante","x":11,"y":1.1,"l":3},{"t":"planta","x":15.4,"y":2.2},{"t":"planta","x":1.3,"y":13.4},{"t":"lixeira","x":15.6,"y":14.2},{"t":"quadro","x":20.4,"y":1.3},{"t":"quadroG","x":23.4,"y":1.2},{"t":"quadro","x":27.2,"y":1.3},{"t":"planta","x":19.9,"y":3.2},{"t":"planta","x":28.2,"y":3.2},{"t":"sofaV","x":20,"y":9.2,"w":1.5,"h":3.4},{"t":"sofaV","x":27,"y":9.2,"w":1.5,"h":3.4},{"t":"sofaH","x":22,"y":7.7,"w":4.6,"h":1.7},{"t":"sofaH","x":22,"y":12.6,"w":4.6,"h":1.7},{"t":"mesaCafe","x":23.1,"y":10,"w":2.6,"h":1.9},{"t":"balcao","x":26,"y":14.9,"w":3,"h":1.1}]
+},
+  "paleta": {"pele":"#f1c9a5","olho":"#1b1b1b","calca":"#3a3f5c"},
+  "sprite": {"pixels":["...hhhh...","..hhhhhh..","..ssssss..","..sesses..","..ssssss..","...cccc...","..cccccc..",".sccccccs.",".sccccccs.","..cccccc..","..pp..pp..","..pp..pp.."]}
+};
+const AGENTES = {
+  "explorador": {"nome":"Explorador","cor":"#3ddc84","cabelo":"#2b2b2b","balao":"🔍"},
+  "planejador": {"nome":"Planejador","cor":"#ffd23f","cabelo":"#6b4a2b","balao":"📋"},
+  "executor": {"nome":"Executor","cor":"#ff8a4c","cabelo":"#1f1f1f","balao":"🔧"},
+  "revisor": {"nome":"Revisor","cor":"#c77dff","cabelo":"#8a8a8a","balao":"🧐"},
+  "general-purpose": {"nome":"Geral","cor":"#4cc9f0","cabelo":"#4a2c1a","balao":"💭"}
+};
+{ // agentes de exemplo: trabalham, terminam, vão para o sofá e voltam pela porta
+  let n = 0, vez = 0;
+  const novo = (k, estado) => ({ id: 'a' + n++, tipo: 'agente', k, estado, info: AGENTES[k], rotulo: AGENTES[k].nome, sub: estado === 'work' ? 'trabalhando' : 'concluiu' });
+  const sessao = { id: 's1', tipo: 'sessao', estado: 'idle', info: { cor: '#ffffff', cabelo: '#222222', balao: '' }, rotulo: 'Sessão', sub: 'aguardando' };
+  let ag = Object.keys(AGENTES).map((k, i) => novo(k, i < 3 ? 'work' : 'done'));
+  const manda = () => Cena.sync([sessao, ...ag]);
+  const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  Cena.init(document.getElementById('sala'), SALA_CFG); manda(); Cena.ativar(false);
+  let visivel = false;
+  if (!calmo) {
+    const olho = new IntersectionObserver(e => { visivel = e[0].isIntersecting; Cena.ativar(visivel); }, { rootMargin: '80px' });
+    olho.observe(document.getElementById('sala'));
+    setInterval(() => {
+      if (!visivel) return;
+      const i = vez++ % ag.length, a = ag[i];
+      ag[i] = a.estado === 'work' ? { ...a, estado: 'done', sub: 'concluiu' } : novo(a.k, 'work');
+      manda();
+    }, 2600);
+  }
+}
+</script>
+</body>
+</html>
