@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>William Amorim, portfólio</title>
-<meta name="claude:search" content="Portfólio jogável de William Amorim, engenheiro de computação. A pessoa dirige uma empilhadeira em miniatura num chão de fábrica, derruba caixas e visita doze paradas com projetos, faculdade e trajetória. Tem também uma versão revista para ler sem jogar. Lembra os portfólios em 3D em que se dirige um carrinho.">
+<meta name="claude:search" content="Portfólio jogável de William Amorim, da Engenharia de Computação. A pessoa dirige uma empilhadeira em miniatura num chão de fábrica, derruba caixas e visita doze paradas com projetos, faculdade e trajetória. Tem também uma versão revista para ler sem jogar. Lembra os portfólios em 3D em que se dirige um carrinho.">
 <meta name="description" content="Dirija uma empilhadeira pela ficha verde que o meu sistema aposentou e conheça meus projetos. Ou leia tudo em formato de revista.">
 <meta property="og:title" content="William Amorim, portfólio">
 <meta property="og:description" content="Dirija uma empilhadeira pela ficha verde que o meu sistema aposentou.">
@@ -86,7 +86,7 @@ footer{padding-block:24px 100px;font-size:15px;background:var(--noite);color:#BA
   <div id="capa">
     <img class="eu" src="img/william.webp" width="916" height="1120" alt="William, de camisa social azul-escura e óculos, fazendo joinha com as duas mãos.">
     <h1>Esta ficha verde mandava na fábrica. Pode passar por cima.</h1>
-    <p>Sou William, engenheiro de computação. Criei, com o pessoal da célula, o sistema que aposentou esse papel. Dirija e veja como foi.</p>
+    <p>Sou William, da Engenharia de Computação. Criei, com o pessoal da célula, o sistema que aposentou esse papel. Dirija e veja como foi.</p>
     <div class="bts"><button type="button" class="bt cheio" id="dirigir">Dirigir</button><button type="button" class="bt" id="ler2">Ler como revista</button></div>
     <small id="como">Setas ou WASD para andar.</small>
   </div>
@@ -164,7 +164,7 @@ footer{padding-block:24px 100px;font-size:15px;background:var(--noite);color:#BA
   <p>Na Maratona SBC de Programação de 2024, 1º lugar na fase local, na UNISAL Lorena, e 20º na regional do Vale do Paraíba.</p>
   <p>Algoritmo, estrutura de dados e relógio correndo. Bom treino para o dia em que a linha para.</p></article></div></div></section>
 
-<section class="tema" id="william"><div class="w"><h2>Conheça William</h2><article id="l-vida" class="perfil"><img class="retrato" src="img/william.webp" width="916" height="1120" loading="lazy" alt="William, de camisa social azul-escura e óculos, fazendo joinha com as duas mãos."><div><h3>Entrei estagiário, saí engenheiro</h3>
+<section class="tema" id="william"><div class="w"><h2>Conheça William</h2><article id="l-vida" class="perfil"><img class="retrato" src="img/william.webp" width="916" height="1120" loading="lazy" alt="William, de camisa social azul-escura e óculos, fazendo joinha com as duas mãos."><div><h3>Entrei estagiário, saí com o GMS no ar</h3>
   <p class="fala">O mais difícil não era programar. Era enxergar pelos olhos de outra pessoa.</p>
   <ul><li><b>2024:</b> monitor de programação e 1º lugar na fase local da maratona, na UNISAL.</li><li><b>2024 a 2025:</b> reparo de aparelhos Apple na Ativa, assistência autorizada em Lorena, com certificação da marca.</li><li><b>2025 a 2026:</b> estágio na Danfoss Power Solutions, em Guaratinguetá, no desenvolvimento do GMS.</li><li><b>Dezembro de 2026:</b> matérias e TCC de Engenharia de Computação concluídos, com nota 10 no TCC.</li></ul>
   <p>Trabalho com Power Platform, SQL, Python, JavaScript e Java. Falo inglês intermediário.</p></div></article></div></section>
@@ -214,7 +214,7 @@ const PARADAS=[
  {id:'unisal',n:'Engenharia de Computação',c:'UNISAL',t:'O TCC nota 10 e as matérias que eu tive.',p:[-20,-33],k:'#1B3FC4'},
  {id:'monitoria',n:'Aprendi ensinando',c:'Monitoria',t:'Cerca de 30 alunos por semana.',p:[0,-40],k:'#FFB3A7'},
  {id:'codigo',n:'Código aberto',c:'Código',t:'Três projetos para abrir e mexer.',p:[20,-33],k:'#2A3142'},
- {id:'vida',n:'De estagiário a engenheiro',c:'Trajetória',t:'O caminho até aqui, degrau por degrau.',p:[-20,-55],k:'#E9ECF1'},
+ {id:'vida',n:'Do estágio ao GMS no ar',c:'Trajetória',t:'O caminho até aqui, degrau por degrau.',p:[-20,-55],k:'#E9ECF1'},
  {id:'maratona',n:'Balão se ganha resolvendo',c:'Maratona',t:'1º lugar na fase local da SBC.',p:[20,-55],k:'#E8505B'},
  {id:'contato',n:'Me chama',c:'Contato',t:'A última parada é uma conversa.',p:[0,-61],k:'#FF7A1A'}];
 const TOTAL=PARADAS.length, escuro=c=>{const n=parseInt(c.slice(1),16);return (n>>16)*.3+(n>>8&255)*.59+(n&255)*.11<120};
@@ -345,7 +345,7 @@ const barras=[];
     face(t,2.8,2.3,0,4.5,.33,g,{emissive:'#fff',emissiveMap:t,emissiveIntensity:.7});caixa(3,.25,1.2,'#14200F',0,3.1,1,g,.08);add(new T.SphereGeometry(.2,14,10),mat('#F0302A'),-.7,3.55,1.1,g);cil(.05,.05,.4,aco,-.7,3.35,1.1,g);cil(.16,.16,.12,'#FFD23F',.4,3.28,1.1,g);cil(.16,.16,.12,'#1FBF63',.85,3.28,1.1,g)});fixo(13,7,2.8,x,3.5,zz);
 }
 { // Trajetoria: degraus
-  const [x,z]=at('vida'),zz=z-3;[['2024','Monitor','#1B3FC4'],['2024','Apple','#48515E'],['2025','Danfoss','#E2000F'],['2026','Engenheiro','#FF7A1A']].forEach(([a,s,c],i)=>{const h=1.6+i*1.35,px=x-5.1+i*3.4;caixa(3.3,h,3.4,c,px,h/2,zz,S,.1);face(letreiro([a,s],'#fff',c,384,256,104),2.9,1.45,px,h-.85,zz+1.72)});
+  const [x,z]=at('vida'),zz=z-3;[['2024','Monitor','#1B3FC4'],['2024','Apple','#48515E'],['2025','Danfoss','#E2000F'],['2026','TCC','#FF7A1A']].forEach(([a,s,c],i)=>{const h=1.6+i*1.35,px=x-5.1+i*3.4;caixa(3.3,h,3.4,c,px,h/2,zz,S,.1);face(letreiro([a,s],'#fff',c,384,256,104),2.9,1.45,px,h-.85,zz+1.72)});
   cil(.09,.09,3.2,aco,x+5.1,7.2,zz);const b=face(letreiro('10','#fff','#1B3FC4',256,160,150),2.2,1.4,x+6.25,8.05,zz,S,{side:T.DoubleSide});anima.push(t=>b.rotation.y=Math.sin(t*2)*.18);fixo(13.6,6,3.4,x,3,zz);
 }
 { // Contato: envelope
