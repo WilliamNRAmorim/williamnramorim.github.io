@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>William Amorim, portfólio</title>
-<meta name="claude:search" content="Portfólio jogável de William Amorim, da Engenharia de Computação. A pessoa dirige uma empilhadeira em miniatura num chão de fábrica, derruba caixas e visita doze paradas com projetos, faculdade e trajetória. Tem também uma versão revista para ler sem jogar. Lembra os portfólios em 3D em que se dirige um carrinho.">
+<meta name="claude:search" content="Portfólio jogável de William Amorim, da Engenharia de Computação. A pessoa dirige uma empilhadeira em miniatura num chão de fábrica, derruba caixas e visita quinze paradas com projetos, faculdade e trajetória. Tem também uma versão revista para ler sem jogar. Lembra os portfólios em 3D em que se dirige um carrinho.">
 <meta name="description" content="Dirija uma empilhadeira pela ficha verde que o meu sistema aposentou e conheça meus projetos. Ou leia tudo em formato de revista.">
 <meta property="og:title" content="William Amorim, portfólio">
 <meta property="og:description" content="Dirija uma empilhadeira pela ficha verde que o meu sistema aposentou.">
@@ -68,7 +68,7 @@ dialog::backdrop{background:rgba(20,24,31,.6)}dialog .x{position:sticky;top:10px
 .mat{display:grid;gap:40px clamp(28px,4vw,56px)}article h3{font-size:clamp(2rem,1.7rem + 1.3vw,2.7rem);margin-bottom:12px}article img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;margin-bottom:16px}
 article a:not(.bt){color:inherit;font-weight:600}article ul{padding-left:1.1em;margin:0 0 1em}article li{margin-bottom:.35em}
 .fala{font-size:1.3rem;line-height:1.35;font-weight:600;margin:0 0 .8em;max-width:44ch}article>p:not(.fala),article ul{max-width:68ch}
-article .retrato,#corpo .retrato{aspect-ratio:auto;max-height:none;width:min(100%,360px);background:var(--emp);padding-top:22px;object-fit:contain}#corpo .retrato{width:200px}@media(min-width:800px){.perfil{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:0 clamp(28px,5vw,70px);align-items:center}}
+article .retrato,#corpo .retrato{aspect-ratio:auto;max-height:none;width:min(100%,360px);background:var(--emp);padding-top:22px;object-fit:contain}#corpo .retrato{width:200px}#equipe .par{margin-bottom:56px}@media(min-width:800px){.par{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:0 clamp(28px,5vw,64px);align-items:center}}article .foto,#corpo .foto{aspect-ratio:auto;max-height:none;height:auto}#corpo .foto{max-width:460px}@media(min-width:800px){.perfil{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:0 clamp(28px,5vw,70px);align-items:center}}
 footer{padding-block:24px 100px;font-size:15px;background:var(--noite);color:#BAC3D1}footer p{margin:0;max-width:80ch}
 @media(min-width:800px){.capa2{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}.nums dl{grid-template-columns:repeat(3,minmax(0,1fr))}.duas{grid-template-columns:repeat(2,minmax(0,1fr))}.tres{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-aspect-ratio:6/5){#capa .eu{position:absolute;right:10px;bottom:100%;height:min(19vh,42vw)}#capa{background:var(--claro);padding-block:22px 24px;border-radius:14px 14px 0 0;right:0;max-width:none}#capa h1{font-size:clamp(2rem,9.4vw,3rem)}}
@@ -80,7 +80,7 @@ footer{padding-block:24px 100px;font-size:15px;background:var(--noite);color:#BA
 <body>
 
 <div id="jogo">
-  <canvas id="cena" tabindex="0" aria-label="Mundo em 3D: uma empilhadeira em miniatura num chão de fábrica com doze paradas. Para ler sem jogar, use o botão Ler como revista."></canvas>
+  <canvas id="cena" tabindex="0" aria-label="Mundo em 3D: uma empilhadeira em miniatura num chão de fábrica com quinze paradas. Para ler sem jogar, use o botão Ler como revista."></canvas>
   <div id="stick"><i></i></div>
   <div class="topo"><b>William Amorim</b><div><a href="#l-contato" id="ir-contato">Contato</a><button type="button" id="ler">Revista</button></div></div>
   <div id="capa">
@@ -99,7 +99,7 @@ footer{padding-block:24px 100px;font-size:15px;background:var(--noite);color:#BA
 
 <div id="revista">
 <button type="button" class="volta" id="jogar">Dirigir pelo portfólio</button>
-<header class="mast"><div class="w"><b>William Amorim</b><a href="#trabalho">Trabalho</a><a href="#l-satelites">Satélites</a><a href="#unisal">UNISAL</a><a href="#william">Conheça William</a><a href="#codigo">Código</a><a href="#l-contato">Contato</a></div></header>
+<header class="mast"><div class="w"><b>William Amorim</b><a href="#trabalho">Trabalho</a><a href="#l-satelites">Satélites</a><a href="#unisal">UNISAL</a><a href="#equipe">Projetos</a><a href="#william">Conheça William</a><a href="#codigo">Código</a><a href="#l-contato">Contato</a></div></header>
 <main>
 <section class="w capa2">
   <div><h2>O slide mais importante do meu TCC não tinha gráfico. Tinha pessoas.</h2>
@@ -159,10 +159,25 @@ footer{padding-block:24px 100px;font-size:15px;background:var(--noite);color:#BA
   <p class="fala">Explicar um laço para quem nunca programou é mais difícil que escrever um.</p>
   <p>Em 2024 fui monitor de Introdução à Programação e atendi cerca de 30 alunos por semana. Naquele semestre, a média da turma subiu 20%.</p>
   <p>Depois, na fábrica, foi a vez de treinar os operadores no GMS.</p></article>
-  <article id="l-maratona"><h3>Balão se ganha resolvendo</h3>
+  <article id="l-maratona"><img class="foto" src="img/maratona.webp" width="1400" height="628" loading="lazy" alt="William e dois companheiros sorrindo, de camiseta da maratona, na sala da competição."><h3>Balão se ganha resolvendo</h3>
   <p class="fala">Na maratona, cada problema resolvido vale um balão.</p>
-  <p>Na Maratona SBC de Programação de 2024, 1º lugar na fase local, na UNISAL Lorena, e 20º na regional do Vale do Paraíba.</p>
+  <p>Na Maratona SBC de Programação de 2024, com o time Os Mulambos, 1º lugar na fase local, na UNISAL Lorena, e 20º na regional do Vale do Paraíba.</p>
   <p>Algoritmo, estrutura de dados e relógio correndo. Bom treino para o dia em que a linha para.</p></article></div></div></section>
+
+<section class="tema claro" id="equipe"><div class="w"><h2>Fora da sala de aula</h2><article id="l-willstation" class="par"><img class="foto" src="img/willstation.webp" width="478" height="445" loading="lazy" alt="William apresenta a Will Station: um fliperama de mesa vermelho e preto, com a tela do RetroPie projetada atrás."><div><h3>Will Station</h3>
+  <p class="fala">Tomei choque. Foi meu choque de realidade.</p>
+  <p>Foram três meses montando sozinho um videogame na faculdade. Monta aqui, desmonta ali, erro no código. Era ponto e vírgula.</p>
+  <p>Tinha dia em que eu me sentia só um cara na frente do computador que não sabia fazer nada. Em outros, eu tinha certeza. Foi ali que entendi o que era engenharia.</p>
+  <p>No fim, tive que devolver as peças. A história ficou.</p>
+  <p><b>Por dentro:</b> Raspberry Pi com tela, Linux, RetroPie, Arduino Uno e um shield de joystick. Com o apoio do professor Carlos Feichas, que ajudou com as peças e com o tempo dele.</p></div></article><div class="mat duas"><article id="l-equipe"><img class="foto" src="img/totem.webp" width="1200" height="900" loading="lazy" alt="William e quatro colegas ao lado do totem com Raspberry Pi e dos notebooks do projeto."><h3>Projetos em equipe</h3>
+  <p class="fala">Antes do GMS, aprendi a entregar em equipe.</p>
+  <p>Na UNISAL, os Projetos Integradores juntam as matérias do semestre num trabalho só. Estes são alguns dos que fiz com meus colegas:</p>
+  <ul><li><b>2023, Scratch:</b> um trabalho sobre ensinar programação a crianças com blocos de encaixe.</li><li><b>2023, Inovação Verde:</b> site em HTML, CSS e JavaScript sobre tecnologia e meio ambiente, com quiz. Antes, ouvimos 12 alunos num questionário.</li><li><b>2024, painel de tráfego da Amazon:</b> três anos de números de acesso organizados em Excel.</li><li><b>2025, servidor para empresas:</b> Ubuntu Server com acesso remoto pelo Tailscale, firewall UFW, Squid Proxy e monitoramento no Grafana, mais o totem com Raspberry Pi da foto. Foi para a VI Mostra de Projetos Integradores.</li></ul></article>
+  <article id="l-escolas"><img class="foto" src="img/robocode.webp" width="741" height="540" loading="lazy" alt="Equipe do projeto de extensão diante do slide Robocode, aprenda a criar robôs."><h3>De volta à escola</h3>
+  <p class="fala">Falar de computação para quem ainda vai escolher o caminho.</p>
+  <p>Em 2025, eu e minha equipe da faculdade fomos a duas escolas públicas da região. Em abril, na EE Gabriel Prestes, em Lorena. Em outubro, na EMEF Prof. Antônio Pinto de Carvalho Neto, em Areias.</p>
+  <p>O assunto era computação e como planejar os estudos.</p>
+  <p><b>Robocode:</b> em outro projeto de extensão, a proposta era ensinar lógica de um jeito mais divertido, programando robôs que batalham entre si.</p></article></div></div></section>
 
 <section class="tema" id="william"><div class="w"><h2>Conheça William</h2><article id="l-vida" class="perfil"><img class="retrato" src="img/william.webp" width="916" height="1120" loading="lazy" alt="William, de camisa social azul-escura e óculos, fazendo joinha com as duas mãos."><div><h3>Entrei estagiário, saí com o GMS no ar</h3>
   <p class="fala">O mais difícil não era programar. Era enxergar pelos olhos de outra pessoa.</p>
@@ -216,7 +231,10 @@ const PARADAS=[
  {id:'codigo',n:'Código aberto',c:'Código',t:'Três projetos para abrir e mexer.',p:[20,-33],k:'#2A3142'},
  {id:'vida',n:'Do estágio ao GMS no ar',c:'Trajetória',t:'O caminho até aqui, degrau por degrau.',p:[-20,-55],k:'#E9ECF1'},
  {id:'maratona',n:'Balão se ganha resolvendo',c:'Maratona',t:'1º lugar na fase local da SBC.',p:[20,-55],k:'#E8505B'},
- {id:'contato',n:'Me chama',c:'Contato',t:'A última parada é uma conversa.',p:[0,-61],k:'#FF7A1A'}];
+ {id:'willstation',n:'Will Station',c:'Will Station',t:'O videogame que montei sozinho em três meses.',p:[0,-61],k:'#14181F'},
+ {id:'equipe',n:'Projetos em equipe',c:'Projetos',t:'Do Scratch ao servidor, antes do GMS.',p:[-20,-77],k:'#9AD4F5'},
+ {id:'escolas',n:'De volta à escola',c:'Escolas',t:'Computação para quem ainda vai escolher.',p:[20,-77],k:'#FFC42E'},
+ {id:'contato',n:'Me chama',c:'Contato',t:'A última parada é uma conversa.',p:[0,-83],k:'#FF7A1A'}];
 const TOTAL=PARADAS.length, escuro=c=>{const n=parseInt(c.slice(1),16);return (n>>16)*.3+(n>>8&255)*.59+(n&255)*.11<120};
 
 async function montar(){
@@ -251,14 +269,14 @@ const solto=(o,forma,massa)=>{const b=new C.Body({mass:massa,material:mObj,shape
 const bloco=(w,h,d,m,x,y,z,massa=1)=>{const o=Array.isArray(m)?add(new T.BoxGeometry(w,h,d),m,x,y,z):caixa(w,h,d,m,x,y,z);solto(o,new C.Box(new C.Vec3(w/2,h/2,d/2)),massa);return o};
 
 /* mundo: chao de fabrica com zonas pintadas; a ficha verde e so uma folha na largada */
-const LX=34,ZS=46,ZN=-70,CZ=(ZS+ZN)/2,PZ=ZS-ZN;
+const LX=34,ZS=46,ZN=-92,CZ=(ZS+ZN)/2,PZ=ZS-ZN;
 add(new T.PlaneGeometry(500,500),mat('#8E98A8',{roughness:1}),0,-1.6,0).rotation.x=-Math.PI/2;
 caixa(LX*2+3,1.4,PZ+3,'#5C6677',0,-.75,CZ,S,.3);
-const solo=tex(1536,2620,(x,w,h)=>{const s=w/(LX*2),X=a=>(a+LX)*s,Z=b=>(b-ZN)*s;
+const solo=tex(1536,3117,(x,w,h)=>{const s=w/(LX*2),X=a=>(a+LX)*s,Z=b=>(b-ZN)*s;
   x.fillStyle='#CDD3DB';x.fillRect(0,0,w,h);
   for(let i=0;i<9000;i++){x.fillStyle=`rgba(${Math.random()<.5?'255,255,255':'60,70,90'},.05)`;x.fillRect(Math.random()*w,Math.random()*h,3,3)}
   x.strokeStyle='rgba(70,80,100,.16)';x.lineWidth=2;for(let a=-LX;a<=LX;a+=8.5){x.beginPath();x.moveTo(X(a),0);x.lineTo(X(a),h);x.stroke()}for(let b=ZN;b<=ZS;b+=8.5){x.beginPath();x.moveTo(0,Z(b));x.lineTo(w,Z(b));x.stroke()}
-  PARADAS.forEach(p=>{const [a,b]=p.p,l=p.id==='gms'||p.id==='satelites'||p.id==='monitoria'||p.id==='contato'?8.3:9.8;x.fillStyle=p.k;x.beginPath();x.roundRect(X(a-l),Z(b-6.4),2*l*s,16.6*s,1.1*s);x.fill()});
+  PARADAS.forEach(p=>{const [a,b]=p.p,l=p.id==='gms'||p.id==='satelites'||p.id==='monitoria'||p.id==='willstation'||p.id==='contato'?8.3:9.8;x.fillStyle=p.k;x.beginPath();x.roundRect(X(a-l),Z(b-6.4),2*l*s,16.6*s,1.1*s);x.fill()});
   const f=1.5*s;x.fillStyle='#FFC42E';x.fillRect(0,0,w,f);x.fillRect(0,h-f,w,f);x.fillRect(0,0,f,h);x.fillRect(w-f,0,f,h);x.save();x.beginPath();x.rect(0,0,w,h);x.rect(f,f,w-2*f,h-2*f);x.clip('evenodd');x.strokeStyle='#1E232D';x.lineWidth=.8*s;for(let i=-h;i<w+h;i+=2.3*s){x.beginPath();x.moveTo(i,0);x.lineTo(i+h,h);x.stroke()}x.restore();
 });
 const papel=add(new T.PlaneGeometry(LX*2,PZ),new T.MeshStandardMaterial({map:solo,roughness:.9}),0,0,CZ);papel.rotation.x=-Math.PI/2;papel.castShadow=false;
@@ -272,7 +290,7 @@ const ficha=tex(1200,1040,(x,w,h)=>{const s=w/28;x.fillStyle='#BFE3A6';x.fillRec
 {const g=new T.Group();S.add(g);g.position.set(23,1,33);g.rotation.y=.35;const az=mat('#1B3FC4',{roughness:.3});const p=(r1,r2,h,m,z)=>{const o=cil(r1,r2,h,m,0,0,z,g);o.rotation.x=Math.PI/2;return o};p(1,1,17,az,0);p(.25,1,2.4,aco,9.7);p(.9,.9,1,aco,-8.6);p(.45,.45,1.2,'#14200F',-9.6);caixa(.35,.3,7,aco,0,1.15,-5,g);fixo(2,2,21,23,1,33,.35)}
 
 /* mangueira que corre pelo corredor */
-{const pts=[[-15,22],[-10,17],[-9.3,6],[-9.3,-4],[-6,-6.2],[4,-6.2],[9.3,-9],[9.3,-22],[9.3,-30],[9.3,-44],[6,-48.5],[-5,-48.5],[-9.3,-53],[-9.3,-66]].map(([x,z])=>new T.Vector3(x,.12,z));add(new T.TubeGeometry(new T.CatmullRomCurve3(pts),260,.17,8),mat('#1C1F1D',{roughness:.5}))}
+{const pts=[[-15,22],[-10,17],[-9.3,6],[-9.3,-4],[-6,-6.2],[4,-6.2],[9.3,-9],[9.3,-22],[9.3,-30],[9.3,-44],[6,-48.5],[-5,-48.5],[-9.3,-53],[-9.3,-66],[-9.3,-88]].map(([x,z])=>new T.Vector3(x,.12,z));add(new T.TubeGeometry(new T.CatmullRomCurve3(pts),260,.17,8),mat('#1C1F1D',{roughness:.5}))}
 
 /* letras do nome */
 const letra=(l,cor)=>{const t=tex(256,256,(x)=>{x.fillStyle=cor;x.fillRect(0,0,256,256);x.fillStyle='#fff';x.font=`700 230px ${TIT}`;x.textAlign='center';x.textBaseline='middle';x.fillText(l,128,140)});const f=new T.MeshStandardMaterial({map:t,roughness:.55}),s=mat(cor);return[s,s,s,s,f,f]};
@@ -355,6 +373,25 @@ const barras=[];
 /* piramide de bobinas para derrubar */
 {const m=mat('#1B3FC4');[4,3,2,1].forEach((n,l)=>{for(let i=0;i<n;i++){const o=cil(.75,.75,1.4,l%2?'#FFC42E':m,(i-(n-1)/2)*1.62,.71+l*1.42,-27.6);solto(o,new C.Cylinder(.75,.75,1.4,12),.45)}})}
 [[31,1],[-31.5,1],[-24,31],[-18,38]].forEach(([x,z])=>{const o=cil(1.3,1.3,1,aco,x,.51,z,S,6);solto(o,new C.Cylinder(1.3,1.3,1,6),2)});
+
+{ // Will Station: fliperama de mesa
+  const [x,z]=at('willstation'),g=new T.Group();g.position.set(x,0,z-3);S.add(g);const v='#E63B1F',p='#16181D';caixa(7,1.4,4.4,'#2A3142',0,.7,0,g,.15);caixa(6,1.9,4,v,0,2.35,0,g,.12);const f=caixa(1,2.6,.1,p,-.9,2.35,2.02,g,.02);f.rotation.z=.6;f.scale.y=.68;
+  const c=caixa(6,4,1.6,v,0,5.2,-1.1,g,.15);c.rotation.x=-.12;[-2.9,2.9].forEach(d=>caixa(.3,4.2,2,p,d,5.2,-.9,g,.1));caixa(6.2,.9,2.3,p,0,7.5,-1,g,.15);face(letreiro('WILL STATION','#FFC42E',p,640,110,84),5.4,.8,0,7.5,.17,g,{emissive:'#fff',emissiveMap:null,emissiveIntensity:0});
+  const tela=tex(480,300,(k,w,h)=>{k.fillStyle='#5DB8F0';k.fillRect(0,0,w,h);k.fillStyle='#E8802B';k.fillRect(0,250,w,50);k.fillStyle='#4CAF50';k.fillRect(0,238,w,14);k.fillStyle='#B5482A';[0,1,2].forEach(i=>k.fillRect(60+i*42,90,38,38));k.fillStyle='#FFC42E';k.fillRect(103,44,36,36);k.fillStyle='#2F9E44';k.fillRect(360,160,64,80);k.fillRect(350,146,84,24);k.fillStyle='#fff';k.font=`700 74px ${TIT}`;k.textAlign='center';k.fillText('JOGAR',w/2,205)});
+  const m=face(tela,4.7,2.8,0,5.2,-.2,g,{emissive:'#fff',emissiveMap:tela,emissiveIntensity:.6});m.rotation.x=-.12;const j=new T.Group();j.position.set(-1.6,3.3,1.1);g.add(j);cil(.09,.09,.9,aco,0,.4,0,j,10);add(new T.SphereGeometry(.32,18,14),mat('#F0302A',{roughness:.25}),0,.95,0,j);
+  [['#FFC42E',.6,1.4],['#1B3FC4',1.4,1],['#3DDC84',1.4,1.8],['#F6F7F9',2.2,1.4]].forEach(([k,a,b])=>cil(.28,.32,.22,k,a,3.38,b,g,18));anima.push(s=>{j.rotation.z=Math.sin(s*3.1)*.35;j.rotation.x=Math.cos(s*2.3)*.25});fixo(7.2,8,4.6,x,4,z-3)}
+{ // Projetos em equipe: servidor, painel e site
+  const [x,z]=at('equipe'),zz=z-3;caixa(3.6,7,3,'#1A2030',x-4.4,3.5,zz,S,.15);[0,1,2,3].forEach(i=>{const y=1.4+i*1.4;caixa(3.1,1.1,.3,'#2E374C',x-4.4,y,zz+1.5,S,.06);[0,1,2].forEach(j=>{const l=add(new T.SphereGeometry(.12,10,8),mat(['#3DDC84','#FFC42E','#3DDC84'][j],{emissive:['#3DDC84','#FFC42E','#3DDC84'][j],emissiveIntensity:1}),x-5.5+j*.4,y,zz+1.7);anima.push(s=>l.visible=Math.sin(s*(3+j)+i*2+j)>-.6)});face(letreiro(['UFW','Squid','Grafana','Ubuntu'][i],'#fff','#2E374C',256,90,64),1.7,.6,x-3.8,y,zz+1.67)});
+  const quadro=(px,w,titulo,cor,des)=>{caixa(w,3.6,.4,'#14181F',x+px,3.6,zz,S,.1);caixa(.5,1.9,.5,'#14181F',x+px,.95,zz);caixa(2,.2,1.6,'#14181F',x+px,.1,zz);face(tex(420,340,(c,a,b)=>{c.fillStyle='#F6F7F9';c.fillRect(0,0,a,b);c.fillStyle=cor;c.fillRect(0,0,a,76);c.fillStyle='#fff';c.font=`700 52px ${TIT}`;c.fillText(titulo,20,56);des(c)}),w-.3,3.3,x+px,3.6,zz+.22)};
+  quadro(0,4,'Painel','#1B3FC4',c=>{[90,150,120,200].forEach((v,i)=>{c.fillStyle=i===3?'#FF7A1A':'#9AA7C4';c.fillRect(40+i*92,315-v,64,v)})});
+  quadro(4.6,4,'Inovação Verde','#2F7D4F',c=>{c.fillStyle='#C9D1DC';[110,170,230].forEach((y,i)=>c.fillRect(24,y,[210,180,200][i],34));c.fillStyle='#FFC42E';c.beginPath();c.arc(325,195,62,0,7);c.fill()});
+  fixo(13.2,7,3.2,x,3.5,zz)}
+{ // Escolas: predio com sino
+  const [x,z]=at('escolas'),zz=z-3;caixa(12,4.4,3.4,'#F6F7F9',x,2.2,zz,S,.1);caixa(12.6,.5,4,'#E8505B',x,4.6,zz,S,.1);caixa(3.6,3,3.6,'#F6F7F9',x,6.2,zz,S,.1);const r=cil(0,3,1.7,'#E8505B',x,8.5,zz,S,4);r.rotation.y=Math.PI/4;
+  face(letreiro('ESCOLA','#fff','#1B3FC4',512,110,88),4.6,1,x,3.75,zz+1.73);caixa(1.9,2.7,.2,'#A8683A',x,1.35,zz+1.7,S,.05);[-4.6,-2.6,2.6,4.6].forEach(d=>caixa(1.4,1.5,.15,'#9AD4F5',x+d,2.1,zz+1.7,S,.05));
+  const s=new T.Group();s.position.set(x,7.1,zz+1.95);S.add(s);cil(.18,.6,.9,mat('#FFC42E',{metalness:.7,roughness:.3}),0,-.55,0,s,18);anima.push(t=>s.rotation.z=Math.sin(t*3)*.35);fixo(12.4,8,3.8,x,4,zz)}
+/* blocos de encaixe no corredor: sempre por ultimo, a ordem dos soltos fica gravada no progresso */
+[['repita','#FF7A1A',-1.9,.62],['mova','#1B3FC4',1.9,.62],['se','#FFC42E',-1.9,1.88],['diga oi','#6B3FE8',1.9,1.88],['início','#E8505B',0,3.14]].forEach(([n,c,dx,y])=>{const o=bloco(3.6,1.2,1.6,c,dx,y,-70,.6),e=face(letreiro(n,escuro(c)?'#fff':'#14181F',c,360,110,80),3,.92,0,0,.81,o);e.castShadow=false;caixa(.8,.22,1,c,-.9,.68,0,o,.05)});
 
 /* empilhadeira */
 const E=new T.Group();S.add(E);const lar='#FF7A1A',pre='#1C211E';
